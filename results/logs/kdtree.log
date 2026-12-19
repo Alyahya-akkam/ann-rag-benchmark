@@ -1,0 +1,54 @@
+[20261203T204708Z-12bc91f1] kdtree n=10000 d=384 params={"leaf_size":16,"n_trees":8,"seed":553,"top_dims":5} data=real threads=1: build 0.099s, index 0.7 MiB, peak RSS 0.17 GiB
+  K=10  leaf_budget=64: recall=0.3489 qps=22210.3 mean=0.045ms p95=0.059ms ndist=544 nq=3452
+  K=10  leaf_budget=256: recall=0.6447 qps=6779.9 mean=0.147ms p95=0.174ms ndist=1842 nq=3452
+  K=10  leaf_budget=1024: recall=0.9109 qps=1880.6 mean=0.532ms p95=0.724ms ndist=5160 nq=3452
+  K=10  leaf_budget=4096: recall=0.9985 qps=622.9 mean=1.605ms p95=1.919ms ndist=9543 nq=3452
+  K=10  leaf_budget=16384: recall=1.0000 qps=370.0 mean=2.703ms p95=3.173ms ndist=10000 nq=3452
+  K=10  leaf_budget=65536: recall=1.0000 qps=371.0 mean=2.696ms p95=3.148ms ndist=10000 nq=3452
+[20261203T204736Z-02c1ba8e] kdtree n=30000 d=384 params={"leaf_size":16,"n_trees":8,"seed":553,"top_dims":5} data=real threads=1: build 0.343s, index 1.8 MiB, peak RSS 0.20 GiB
+  K=10  leaf_budget=64: recall=0.3134 qps=15574.4 mean=0.064ms p95=0.075ms ndist=849 nq=3452
+  K=10  leaf_budget=256: recall=0.5901 qps=4536.5 mean=0.220ms p95=0.303ms ndist=3034 nq=3452
+  K=10  leaf_budget=1024: recall=0.8572 qps=1349.4 mean=0.741ms p95=0.845ms ndist=9545 nq=3452
+  K=10  leaf_budget=4096: recall=0.9873 qps=414.8 mean=2.411ms p95=2.763ms ndist=22696 nq=3452
+  K=10  leaf_budget=16384: recall=1.0000 qps=147.7 mean=6.772ms p95=7.925ms ndist=30000 nq=3452
+  K=10  leaf_budget=65536: recall=1.0000 qps=148.6 mean=6.730ms p95=7.879ms ndist=30000 nq=3452
+[20261203T204835Z-aa7acb24] kdtree n=100000 d=384 params={"leaf_size":16,"n_trees":8,"seed":553,"top_dims":5} data=real threads=1: build 2.289s, index 6.4 MiB, peak RSS 0.32 GiB
+  K=10  leaf_budget=64: recall=0.2341 qps=9703.0 mean=0.103ms p95=0.127ms ndist=740 nq=3452
+  K=10  leaf_budget=256: recall=0.4498 qps=2849.1 mean=0.351ms p95=0.414ms ndist=2794 nq=3452
+  K=10  leaf_budget=1024: recall=0.7100 qps=749.5 mean=1.334ms p95=1.616ms ndist=9916 nq=3452
+  K=10  leaf_budget=4096: recall=0.9116 qps=209.3 mean=4.778ms p95=5.739ms ndist=30951 nq=3452
+  K=10  leaf_budget=16384: recall=0.9933 qps=65.5 mean=15.256ms p95=17.564ms ndist=73722 nq=3452
+  K=10  leaf_budget=65536: recall=1.0000 qps=26.9 mean=37.227ms p95=40.464ms ndist=100000 nq=3452
+[20261203T205203Z-d34bd800] kdtree n=300000 d=384 params={"leaf_size":16,"n_trees":8,"seed":553,"top_dims":5} data=real threads=1: build 8.336s, index 22.3 MiB, peak RSS 0.64 GiB
+  K=10  leaf_budget=64: recall=0.1893 qps=9066.9 mean=0.110ms p95=0.127ms ndist=571 nq=3452
+  K=10  leaf_budget=256: recall=0.3649 qps=2469.9 mean=0.405ms p95=0.470ms ndist=2216 nq=3452
+  K=10  leaf_budget=1024: recall=0.5993 qps=661.7 mean=1.511ms p95=1.663ms ndist=8357 nq=3452
+  K=10  leaf_budget=4096: recall=0.8187 qps=176.5 mean=5.667ms p95=6.227ms ndist=29626 nq=3452
+  K=10  leaf_budget=16384: recall=0.9557 qps=49.1 mean=20.363ms p95=22.196ms ndist=92477 nq=3452
+  K=10  leaf_budget=65536: recall=0.9972 qps=15.0 mean=66.649ms p95=71.992ms ndist=220476 nq=3452
+[20261203T205741Z-83027394] kdtree n=1000000 d=384 params={"leaf_size":16,"n_trees":8,"seed":553,"top_dims":5} data=real threads=1: build 32.635s, index 58.3 MiB, peak RSS 1.72 GiB
+  K=10  leaf_budget=64: recall=0.2171 qps=5434.0 mean=0.184ms p95=0.240ms ndist=953 nq=3452
+  K=10  leaf_budget=256: recall=0.3907 qps=1540.4 mean=0.649ms p95=0.719ms ndist=3722 nq=3452
+  K=10  leaf_budget=1024: recall=0.6134 qps=395.6 mean=2.528ms p95=2.916ms ndist=14228 nq=3452
+  K=10  leaf_budget=4096: recall=0.8139 qps=103.5 mean=9.660ms p95=10.734ms ndist=52030 nq=3452
+  K=10  leaf_budget=16384: recall=0.9445 qps=28.4 mean=35.204ms p95=39.019ms ndist=174312 nq=3452
+  K=10  leaf_budget=65536: recall=0.9919 qps=8.7 mean=115.318ms p95=126.938ms ndist=488111 nq=3452
+[20261203T210742Z-7e3f6c6b] kdtree n=2681468 d=384 params={"leaf_size":16,"n_trees":8,"seed":553,"top_dims":5} data=real threads=1: build 117.338s, index 188.1 MiB, peak RSS 4.42 GiB
+  K=1   leaf_budget=64: recall=0.3184 qps=6283.3 mean=0.159ms p95=0.181ms ndist=646 nq=3452
+  K=1   leaf_budget=256: recall=0.5020 qps=1740.4 mean=0.575ms p95=0.637ms ndist=2552 nq=3452
+  K=1   leaf_budget=1024: recall=0.7008 qps=447.3 mean=2.235ms p95=2.430ms ndist=9972 nq=3452
+  K=1   leaf_budget=4096: recall=0.8725 qps=114.5 mean=8.732ms p95=9.539ms ndist=38127 nq=3452
+  K=1   leaf_budget=16384: recall=0.9548 qps=30.0 mean=33.351ms p95=36.277ms ndist=139438 nq=3452
+  K=1   leaf_budget=65536: recall=0.9907 qps=8.0 mean=124.366ms p95=137.143ms ndist=466855 nq=3452
+  K=10  leaf_budget=64: recall=0.1958 qps=6172.8 mean=0.162ms p95=0.188ms ndist=646 nq=3452
+  K=10  leaf_budget=256: recall=0.3556 qps=1694.3 mean=0.590ms p95=0.696ms ndist=2552 nq=3452
+  K=10  leaf_budget=1024: recall=0.5600 qps=442.7 mean=2.259ms p95=2.545ms ndist=9972 nq=3452
+  K=10  leaf_budget=4096: recall=0.7585 qps=115.6 mean=8.653ms p95=9.374ms ndist=38127 nq=3452
+  K=10  leaf_budget=16384: recall=0.9031 qps=30.0 mean=33.298ms p95=36.312ms ndist=139438 nq=3452
+  K=10  leaf_budget=65536: recall=0.9764 qps=8.0 mean=125.247ms p95=138.439ms ndist=466855 nq=3452
+  K=100 leaf_budget=64: recall=0.0831 qps=5925.8 mean=0.169ms p95=0.190ms ndist=646 nq=3452
+  K=100 leaf_budget=256: recall=0.1789 qps=1670.4 mean=0.599ms p95=0.690ms ndist=2552 nq=3452
+  K=100 leaf_budget=1024: recall=0.3370 qps=441.0 mean=2.268ms p95=2.603ms ndist=9972 nq=3452
+  K=100 leaf_budget=4096: recall=0.5479 qps=113.9 mean=8.776ms p95=9.682ms ndist=38127 nq=3452
+  K=100 leaf_budget=16384: recall=0.7665 qps=29.6 mean=33.741ms p95=36.969ms ndist=139438 nq=3452
+  K=100 leaf_budget=65536: recall=0.9238 qps=8.0 mean=125.557ms p95=138.691ms ndist=466855 nq=3452

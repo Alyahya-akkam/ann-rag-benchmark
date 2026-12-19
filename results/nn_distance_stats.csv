@@ -1,0 +1,67 @@
+n,quantity,count,unit,q05,q25,q50,q75,q95,mean,note
+10000,dist_nn1,3452,euclidean,0.8142675023,0.9523925468,1.021643481,1.078888453,1.134948566,1.006067602,"distance to the 1-th exact neighbour, all queries"
+10000,dist_nn10,3452,euclidean,1.073444029,1.122296953,1.150548435,1.174370397,1.202428916,1.146545531,"distance to the 10-th exact neighbour, all queries"
+10000,dist_nn100,3452,euclidean,1.205893401,1.227878727,1.243734895,1.258353218,1.27902283,1.243168426,"distance to the 100-th exact neighbour, all queries"
+10000,dist_random_pair,1000000,euclidean,1.307631758,1.378358466,1.415347998,1.447554416,1.489772222,1.409250666,"1000000 uniform (query, corpus point) pairs, seed [553, n]"
+10000,mean_sq_dist_all_points,3452,squared_euclidean,1.960247405,1.978599331,1.990236933,2.000835366,2.014288554,1.989187485,exact mean over the prefix: 2 - 2 q.xbar
+10000,rel_contrast_K1,3452,ratio,1.538516264,1.707920161,1.904840355,2.196828129,3.001919913,2.037454286,mean_x||x-q||^2 / r_1(q)^2 (Prop. K.3 factor)
+10000,rel_contrast_K10,3452,ratio,1.375233139,1.441917032,1.502126128,1.578895418,1.729087105,1.518598729,mean_x||x-q||^2 / r_10(q)^2 (Prop. K.3 factor)
+10000,rel_contrast_K100,3452,ratio,1.221371478,1.257572821,1.284987456,1.31740212,1.363312955,1.288218458,mean_x||x-q||^2 / r_100(q)^2 (Prop. K.3 factor)
+10000,median_random_over_median_nn1,1,ratio,,,,,,1.3853639,median random-pair distance / median distance to k-th NN
+10000,median_random_over_median_nn10,1,ratio,,,,,,1.230150731,median random-pair distance / median distance to k-th NN
+10000,median_random_over_median_nn100,1,ratio,,,,,,1.13798206,median random-pair distance / median distance to k-th NN
+30000,dist_nn1,3452,euclidean,0.7387695355,0.877033031,0.957159635,1.024250202,1.097137735,0.9426323665,"distance to the 1-th exact neighbour, all queries"
+30000,dist_nn10,3452,euclidean,1.009787533,1.068201224,1.103089456,1.133279178,1.168844044,1.098144325,"distance to the 10-th exact neighbour, all queries"
+30000,dist_nn100,3452,euclidean,1.149301966,1.180768989,1.200493076,1.218451794,1.241100705,1.198688081,"distance to the 100-th exact neighbour, all queries"
+30000,dist_random_pair,1000000,euclidean,1.307654853,1.378310851,1.415483653,1.447600701,1.489795409,1.409288245,"1000000 uniform (query, corpus point) pairs, seed [553, n]"
+30000,mean_sq_dist_all_points,3452,squared_euclidean,1.95966265,1.978736222,1.990434403,2.00093362,2.014579817,1.989253548,exact mean over the prefix: 2 - 2 q.xbar
+30000,rel_contrast_K1,3452,ratio,1.645026385,1.895316687,2.173426347,2.586417407,3.640945989,2.354146793,mean_x||x-q||^2 / r_1(q)^2 (Prop. K.3 factor)
+30000,rel_contrast_K10,3452,ratio,1.454083752,1.547058535,1.634188973,1.746978051,1.951318438,1.659808981,mean_x||x-q||^2 / r_10(q)^2 (Prop. K.3 factor)
+30000,rel_contrast_K100,3452,ratio,1.293604478,1.340490534,1.379699432,1.424982605,1.506879478,1.38667004,mean_x||x-q||^2 / r_100(q)^2 (Prop. K.3 factor)
+30000,median_random_over_median_nn1,1,ratio,,,,,,1.478837595,median random-pair distance / median distance to k-th NN
+30000,median_random_over_median_nn10,1,ratio,,,,,,1.283199332,median random-pair distance / median distance to k-th NN
+30000,median_random_over_median_nn100,1,ratio,,,,,,1.179085228,median random-pair distance / median distance to k-th NN
+100000,dist_nn1,3452,euclidean,0.6711966659,0.7963623743,0.8810189828,0.9557347276,1.041343169,0.8713721506,"distance to the 1-th exact neighbour, all queries"
+100000,dist_nn10,3452,euclidean,0.9256074527,0.9974689339,1.04627082,1.084901975,1.128097009,1.038607417,"distance to the 10-th exact neighbour, all queries"
+100000,dist_nn100,3452,euclidean,1.082033362,1.126622196,1.152215957,1.174113285,1.201855961,1.148547963,"distance to the 100-th exact neighbour, all queries"
+100000,dist_random_pair,1000000,euclidean,1.307914405,1.378273649,1.415372689,1.44755452,1.489747065,1.409283323,"1000000 uniform (query, corpus point) pairs, seed [553, n]"
+100000,mean_sq_dist_all_points,3452,squared_euclidean,1.959494919,1.978853495,1.990413797,2.000991315,2.014456049,1.989225016,exact mean over the prefix: 2 - 2 q.xbar
+100000,rel_contrast_K1,3452,ratio,1.832371672,2.175952997,2.567065322,3.138289589,4.433578727,2.779675207,mean_x||x-q||^2 / r_1(q)^2 (Prop. K.3 factor)
+100000,rel_contrast_K10,3452,ratio,1.558290138,1.688341834,1.817259131,2.003126955,2.324051414,1.865698548,mean_x||x-q||^2 / r_10(q)^2 (Prop. K.3 factor)
+100000,rel_contrast_K100,3452,ratio,1.375819905,1.443472444,1.498272594,1.56594505,1.703328792,1.512624905,mean_x||x-q||^2 / r_100(q)^2 (Prop. K.3 factor)
+100000,median_random_over_median_nn1,1,ratio,,,,,,1.606517812,median random-pair distance / median distance to k-th NN
+100000,median_random_over_median_nn10,1,ratio,,,,,,1.352778517,median random-pair distance / median distance to k-th NN
+100000,median_random_over_median_nn100,1,ratio,,,,,,1.228391848,median random-pair distance / median distance to k-th NN
+300000,dist_nn1,3452,euclidean,0.6142768797,0.7278002788,0.8044654386,0.8838154905,0.9851445018,0.80336422,"distance to the 1-th exact neighbour, all queries"
+300000,dist_nn10,3452,euclidean,0.8461709363,0.9270221152,0.9836335341,1.034305593,1.089637926,0.9778975807,"distance to the 10-th exact neighbour, all queries"
+300000,dist_nn100,3452,euclidean,1.016297869,1.071328661,1.106099464,1.133335374,1.16723993,1.100427287,"distance to the 100-th exact neighbour, all queries"
+300000,dist_random_pair,1000000,euclidean,1.307670466,1.378315002,1.415338552,1.447538056,1.489770012,1.409227312,"1000000 uniform (query, corpus point) pairs, seed [553, n]"
+300000,mean_sq_dist_all_points,3452,squared_euclidean,1.959643114,1.978908878,1.990403531,2.001046074,2.014416596,1.989255069,exact mean over the prefix: 2 - 2 q.xbar
+300000,rel_contrast_K1,3452,ratio,2.045315975,2.546296035,3.080354499,3.757916526,5.294346817,3.28776971,mean_x||x-q||^2 / r_1(q)^2 (Prop. K.3 factor)
+300000,rel_contrast_K10,3452,ratio,1.67090528,1.854619919,2.053739646,2.316587274,2.783376839,2.120174988,mean_x||x-q||^2 / r_10(q)^2 (Prop. K.3 factor)
+300000,rel_contrast_K100,3452,ratio,1.45758454,1.5462722,1.627821247,1.733020818,1.930554456,1.651857396,mean_x||x-q||^2 / r_100(q)^2 (Prop. K.3 factor)
+300000,median_random_over_median_nn1,1,ratio,,,,,,1.759352837,median random-pair distance / median distance to k-th NN
+300000,median_random_over_median_nn10,1,ratio,,,,,,1.438888064,median random-pair distance / median distance to k-th NN
+300000,median_random_over_median_nn100,1,ratio,,,,,,1.279576202,median random-pair distance / median distance to k-th NN
+1000000,dist_nn1,3452,euclidean,0.5571458555,0.6657582538,0.7383845218,0.8140266163,0.9239377382,0.7396993217,"distance to the 1-th exact neighbour, all queries"
+1000000,dist_nn10,3452,euclidean,0.7572137534,0.8428413273,0.9046429493,0.9665498792,1.036466246,0.9025971935,"distance to the 10-th exact neighbour, all queries"
+1000000,dist_nn100,3452,euclidean,0.9346027152,1.001378568,1.048639717,1.08557201,1.127239158,1.041371196,"distance to the 100-th exact neighbour, all queries"
+1000000,dist_random_pair,1000000,euclidean,1.307943411,1.37820335,1.415267249,1.447477192,1.489707041,1.409196375,"1000000 uniform (query, corpus point) pairs, seed [553, n]"
+1000000,mean_sq_dist_all_points,3452,squared_euclidean,1.959412934,1.97875969,1.99036071,2.000988854,2.014517449,1.989228291,exact mean over the prefix: 2 - 2 q.xbar
+1000000,rel_contrast_K1,3452,ratio,2.32501997,3.000779468,3.645849232,4.498039004,6.387211954,3.897143186,mean_x||x-q||^2 / r_1(q)^2 (Prop. K.3 factor)
+1000000,rel_contrast_K10,3452,ratio,1.845132955,2.127778497,2.432688395,2.804705408,3.466208599,2.513794045,mean_x||x-q||^2 / r_10(q)^2 (Prop. K.3 factor)
+1000000,rel_contrast_K100,3452,ratio,1.560152939,1.686453732,1.810793795,1.985287381,2.277713915,1.853792492,mean_x||x-q||^2 / r_100(q)^2 (Prop. K.3 factor)
+1000000,median_random_over_median_nn1,1,ratio,,,,,,1.916707633,median random-pair distance / median distance to k-th NN
+1000000,median_random_over_median_nn10,1,ratio,,,,,,1.564448438,median random-pair distance / median distance to k-th NN
+1000000,median_random_over_median_nn100,1,ratio,,,,,,1.349622016,median random-pair distance / median distance to k-th NN
+2681468,dist_nn1,3452,euclidean,0.5230099934,0.6207882817,0.6921603381,0.7646413512,0.8822723175,0.6950409828,"distance to the 1-th exact neighbour, all queries"
+2681468,dist_nn10,3452,euclidean,0.6851194706,0.7746572317,0.8365348215,0.9022961775,0.9878804082,0.8382628567,"distance to the 10-th exact neighbour, all queries"
+2681468,dist_nn100,3452,euclidean,0.8641509677,0.93997587,0.993430162,1.041901732,1.091547404,0.9871885696,"distance to the 100-th exact neighbour, all queries"
+2681468,dist_random_pair,1000000,euclidean,1.307605991,1.378181832,1.415380525,1.447530303,1.48959841,1.409196406,"1000000 uniform (query, corpus point) pairs, seed [553, n]"
+2681468,mean_sq_dist_all_points,3452,squared_euclidean,1.959397248,1.978764541,1.990353569,2.001004967,2.01453137,1.989238709,exact mean over the prefix: 2 - 2 q.xbar
+2681468,rel_contrast_K1,3452,ratio,2.541184471,3.405366576,4.146093951,5.175305488,7.265225046,4.442215584,mean_x||x-q||^2 / r_1(q)^2 (Prop. K.3 factor)
+2681468,rel_contrast_K10,3452,ratio,2.030102688,2.443086266,2.842593397,3.322099217,4.22860904,2.938583838,mean_x||x-q||^2 / r_10(q)^2 (Prop. K.3 factor)
+2681468,rel_contrast_K100,3452,ratio,1.665019106,1.829795912,2.016022393,2.256301048,2.672931276,2.075803034,mean_x||x-q||^2 / r_100(q)^2 (Prop. K.3 factor)
+2681468,median_random_over_median_nn1,1,ratio,,,,,,2.044873778,median random-pair distance / median distance to k-th NN
+2681468,median_random_over_median_nn10,1,ratio,,,,,,1.691956496,median random-pair distance / median distance to k-th NN
+2681468,median_random_over_median_nn100,1,ratio,,,,,,1.424740842,median random-pair distance / median distance to k-th NN

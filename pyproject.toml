@@ -1,0 +1,31 @@
+[project]
+name = "annrag"
+version = "0.1.0"
+description = "ICS 553 term project: algorithmic trade-offs in approximate nearest neighbor search for RAG"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy",
+    "numba",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "threadpoolctl",
+    "psutil",
+]
+
+[project.optional-dependencies]
+# only needed to (re)create the embeddings
+embed = ["torch", "sentence-transformers", "datasets", "huggingface_hub"]
+# tests + library reference checks (never benchmarked as our methods)
+dev = ["pytest", "faiss-cpu"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: longer tests (deselect with -m 'not slow')"]

@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-04T01:05:56Z",
+  "command": "python -m pytest -q (run as: .venv/bin/python -m pytest -q -rs -p no:cacheprovider, plus --junitxml to a temporary file)",
+  "cwd": ".",
+  "exit_status": 0,
+  "duration_seconds": 40.0,
+  "collected": 140,
+  "passed": 140,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "skip_reasons": {},
+  "tests_per_file": {
+    "tests/test_bench.py": 9,
+    "tests/test_data_pipeline.py": 6,
+    "tests/test_exact.py": 20,
+    "tests/test_hnsw.py": 33,
+    "tests/test_kdtree.py": 37,
+    "tests/test_kernel.py": 13,
+    "tests/test_lsh.py": 22
+  },
+  "pytest_summary_line": "140 passed in 38.95s"
+}

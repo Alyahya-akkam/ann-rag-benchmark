@@ -1,0 +1,248 @@
+[20261203T213914Z-1139174c] lsh n=10000 d=384 params={"L":64,"k":12,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 0.097s, index 8.8 MiB, peak RSS 0.22 GiB
+  K=10  tables=1: recall=0.0161 qps=147329.4 mean=0.007ms p95=0.013ms ndist=35 nq=3452
+  K=10  tables=2: recall=0.0347 qps=103416.0 mean=0.010ms p95=0.020ms ndist=81 nq=3452
+  K=10  tables=4: recall=0.0742 qps=55218.3 mean=0.018ms p95=0.037ms ndist=195 nq=3452
+  K=10  tables=8: recall=0.1470 qps=29644.5 mean=0.034ms p95=0.061ms ndist=416 nq=3452
+  K=10  tables=16: recall=0.2443 qps=18079.8 mean=0.055ms p95=0.086ms ndist=694 nq=3452
+  K=10  tables=32: recall=0.4163 qps=9565.4 mean=0.105ms p95=0.150ms ndist=1318 nq=3452
+  K=10  tables=64: recall=0.6194 qps=5805.9 mean=0.172ms p95=0.227ms ndist=2220 nq=3452
+[20261203T213916Z-e36e4b9a] lsh n=30000 d=384 params={"L":64,"k":12,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 0.270s, index 23.8 MiB, peak RSS 0.28 GiB
+  K=10  tables=1: recall=0.0200 qps=85444.0 mean=0.012ms p95=0.033ms ndist=106 nq=3452
+  K=10  tables=2: recall=0.0444 qps=47622.9 mean=0.021ms p95=0.053ms ndist=244 nq=3452
+  K=10  tables=4: recall=0.0945 qps=22261.5 mean=0.045ms p95=0.103ms ndist=586 nq=3452
+  K=10  tables=8: recall=0.1832 qps=10555.2 mean=0.095ms p95=0.181ms ndist=1253 nq=3452
+  K=10  tables=16: recall=0.2984 qps=6828.6 mean=0.146ms p95=0.244ms ndist=2082 nq=3452
+  K=10  tables=32: recall=0.4927 qps=3658.5 mean=0.273ms p95=0.400ms ndist=3960 nq=3452
+  K=10  tables=64: recall=0.7020 qps=2142.0 mean=0.467ms p95=0.625ms ndist=6664 nq=3452
+[20261203T213921Z-c6f7ad15] lsh n=100000 d=384 params={"L":64,"k":12,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 0.805s, index 77.1 MiB, peak RSS 0.42 GiB
+  K=10  tables=1: recall=0.0282 qps=34132.6 mean=0.029ms p95=0.097ms ndist=350 nq=3452
+  K=10  tables=2: recall=0.0600 qps=14035.7 mean=0.071ms p95=0.194ms ndist=807 nq=3452
+  K=10  tables=4: recall=0.1234 qps=5695.8 mean=0.176ms p95=0.409ms ndist=1954 nq=3452
+  K=10  tables=8: recall=0.2327 qps=2520.2 mean=0.397ms p95=0.779ms ndist=4170 nq=3452
+  K=10  tables=16: recall=0.3722 qps=1470.2 mean=0.680ms p95=1.152ms ndist=6931 nq=3452
+  K=10  tables=32: recall=0.5879 qps=744.8 mean=1.343ms p95=2.018ms ndist=13214 nq=3452
+  K=10  tables=64: recall=0.7903 qps=432.0 mean=2.315ms p95=3.154ms ndist=22239 nq=3452
+[20261203T213939Z-ccd74e90] lsh n=300000 d=384 params={"L":64,"k":12,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 2.436s, index 231.2 MiB, peak RSS 0.84 GiB
+  K=10  tables=1: recall=0.0375 qps=9437.9 mean=0.106ms p95=0.403ms ndist=1051 nq=3452
+  K=10  tables=2: recall=0.0787 qps=3563.2 mean=0.281ms p95=0.833ms ndist=2421 nq=3452
+  K=10  tables=4: recall=0.1570 qps=1486.8 mean=0.673ms p95=1.655ms ndist=5854 nq=3452
+  K=10  tables=8: recall=0.2900 qps=665.7 mean=1.502ms p95=3.005ms ndist=12505 nq=3452
+  K=10  tables=16: recall=0.4540 qps=395.7 mean=2.527ms p95=4.304ms ndist=20793 nq=3452
+  K=10  tables=32: recall=0.6809 qps=204.1 mean=4.899ms p95=7.304ms ndist=39640 nq=3452
+  K=10  tables=64: recall=0.8637 qps=120.2 mean=8.317ms p95=11.277ms ndist=66739 nq=3452
+[20261203T214046Z-e67456ee] lsh n=1000000 d=384 params={"L":64,"k":12,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 8.321s, index 757.2 MiB, peak RSS 2.36 GiB
+  K=10  tables=1: recall=0.0523 qps=2273.7 mean=0.440ms p95=1.939ms ndist=3511 nq=3452
+  K=10  tables=2: recall=0.1064 qps=870.0 mean=1.149ms p95=3.567ms ndist=8089 nq=3452
+  K=10  tables=4: recall=0.2097 qps=390.0 mean=2.564ms p95=6.563ms ndist=19546 nq=3452
+  K=10  tables=8: recall=0.3677 qps=184.9 mean=5.410ms p95=10.936ms ndist=41736 nq=3452
+  K=10  tables=16: recall=0.5550 qps=109.9 mean=9.103ms p95=15.642ms ndist=69339 nq=3452
+  K=10  tables=32: recall=0.7762 qps=57.1 mean=17.525ms p95=26.133ms ndist=132174 nq=3452
+  K=10  tables=64: recall=0.9253 qps=33.2 mean=30.154ms p95=40.646ms ndist=222516 nq=3452
+[20261203T214445Z-37b823c4] lsh n=2681468 d=384 params={"L":64,"k":12,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 23.145s, index 2001.6 MiB, peak RSS 5.99 GiB
+  K=1   tables=1: recall=0.0976 qps=746.7 mean=1.339ms p95=6.364ms ndist=9443 nq=3452
+  K=1   tables=2: recall=0.1857 qps=292.0 mean=3.425ms p95=10.494ms ndist=21709 nq=3452
+  K=1   tables=4: recall=0.3415 qps=134.3 mean=7.446ms p95=18.887ms ndist=52431 nq=3452
+  K=1   tables=8: recall=0.5687 qps=63.9 mean=15.654ms p95=31.286ms ndist=111885 nq=3452
+  K=1   tables=16: recall=0.7700 qps=38.4 mean=26.019ms p95=44.643ms ndist=185906 nq=3452
+  K=1   tables=32: recall=0.9313 qps=20.0 mean=50.118ms p95=74.266ms ndist=354415 nq=3452
+  K=1   tables=64: recall=0.9861 qps=11.6 mean=86.213ms p95=114.976ms ndist=596762 nq=3452
+  K=10  tables=1: recall=0.0651 qps=756.5 mean=1.322ms p95=6.339ms ndist=9443 nq=3452
+  K=10  tables=2: recall=0.1312 qps=293.6 mean=3.406ms p95=10.427ms ndist=21709 nq=3452
+  K=10  tables=4: recall=0.2533 qps=135.5 mean=7.379ms p95=19.062ms ndist=52431 nq=3452
+  K=10  tables=8: recall=0.4366 qps=64.5 mean=15.502ms p95=31.020ms ndist=111885 nq=3452
+  K=10  tables=16: recall=0.6376 qps=38.2 mean=26.193ms p95=44.439ms ndist=185906 nq=3452
+  K=10  tables=32: recall=0.8465 qps=19.9 mean=50.317ms p95=74.946ms ndist=354415 nq=3452
+  K=10  tables=64: recall=0.9578 qps=11.6 mean=86.212ms p95=115.272ms ndist=596762 nq=3452
+  K=100 tables=1: recall=0.0368 qps=746.2 mean=1.340ms p95=6.418ms ndist=9443 nq=3452
+  K=100 tables=2: recall=0.0774 qps=295.2 mean=3.388ms p95=10.426ms ndist=21709 nq=3452
+  K=100 tables=4: recall=0.1552 qps=134.1 mean=7.455ms p95=19.195ms ndist=52431 nq=3452
+  K=100 tables=8: recall=0.2852 qps=64.1 mean=15.609ms p95=31.290ms ndist=111885 nq=3452
+  K=100 tables=16: recall=0.4471 qps=38.5 mean=25.997ms p95=44.302ms ndist=185906 nq=3452
+  K=100 tables=32: recall=0.6723 qps=19.9 mean=50.336ms p95=74.529ms ndist=354415 nq=3452
+  K=100 tables=64: recall=0.8587 qps=11.6 mean=86.448ms p95=115.588ms ndist=596762 nq=3452
+[20261203T221814Z-649d227b] lsh n=10000 d=384 params={"L":64,"k":16,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 0.105s, index 9.2 MiB, peak RSS 0.23 GiB
+  K=10  tables=1: recall=0.0026 qps=172985.0 mean=0.006ms p95=0.007ms ndist=3 nq=3452
+  K=10  tables=2: recall=0.0067 qps=157858.2 mean=0.006ms p95=0.009ms ndist=9 nq=3452
+  K=10  tables=4: recall=0.0184 qps=125857.1 mean=0.008ms p95=0.014ms ndist=34 nq=3452
+  K=10  tables=8: recall=0.0373 qps=83393.1 mean=0.012ms p95=0.021ms ndist=66 nq=3452
+  K=10  tables=16: recall=0.0660 qps=53610.5 mean=0.019ms p95=0.029ms ndist=107 nq=3452
+  K=10  tables=32: recall=0.1269 qps=30802.6 mean=0.032ms p95=0.045ms ndist=213 nq=3452
+  K=10  tables=64: recall=0.2286 qps=17721.7 mean=0.056ms p95=0.079ms ndist=431 nq=3452
+[20261203T221815Z-9856aa1d] lsh n=30000 d=384 params={"L":64,"k":16,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 0.320s, index 24.2 MiB, peak RSS 0.29 GiB
+  K=10  tables=1: recall=0.0042 qps=135028.3 mean=0.007ms p95=0.016ms ndist=9 nq=3452
+  K=10  tables=2: recall=0.0101 qps=112191.9 mean=0.009ms p95=0.018ms ndist=28 nq=3452
+  K=10  tables=4: recall=0.0242 qps=66131.8 mean=0.015ms p95=0.038ms ndist=101 nq=3452
+  K=10  tables=8: recall=0.0494 qps=38222.3 mean=0.026ms p95=0.054ms ndist=197 nq=3452
+  K=10  tables=16: recall=0.0907 qps=24750.9 mean=0.040ms p95=0.071ms ndist=321 nq=3452
+  K=10  tables=32: recall=0.1708 qps=13325.2 mean=0.075ms p95=0.114ms ndist=640 nq=3452
+  K=10  tables=64: recall=0.2998 qps=7436.6 mean=0.134ms p95=0.200ms ndist=1288 nq=3452
+[20261203T221817Z-59c5a245] lsh n=100000 d=384 params={"L":64,"k":16,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 1.108s, index 77.5 MiB, peak RSS 0.43 GiB
+  K=10  tables=1: recall=0.0065 qps=70326.6 mean=0.014ms p95=0.038ms ndist=30 nq=3452
+  K=10  tables=2: recall=0.0161 qps=65444.3 mean=0.015ms p95=0.037ms ndist=93 nq=3452
+  K=10  tables=4: recall=0.0384 qps=28651.1 mean=0.035ms p95=0.100ms ndist=338 nq=3452
+  K=10  tables=8: recall=0.0742 qps=13246.2 mean=0.075ms p95=0.175ms ndist=657 nq=3452
+  K=10  tables=16: recall=0.1327 qps=7680.0 mean=0.130ms p95=0.245ms ndist=1070 nq=3452
+  K=10  tables=32: recall=0.2372 qps=4229.0 mean=0.236ms p95=0.390ms ndist=2131 nq=3452
+  K=10  tables=64: recall=0.3992 qps=2126.7 mean=0.470ms p95=0.743ms ndist=4292 nq=3452
+[20261203T221822Z-4f4d5449] lsh n=300000 d=384 params={"L":64,"k":16,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 3.117s, index 231.5 MiB, peak RSS 0.84 GiB
+  K=10  tables=1: recall=0.0090 qps=57403.2 mean=0.017ms p95=0.049ms ndist=92 nq=3452
+  K=10  tables=2: recall=0.0221 qps=24904.4 mean=0.040ms p95=0.128ms ndist=279 nq=3452
+  K=10  tables=4: recall=0.0525 qps=8353.9 mean=0.120ms p95=0.378ms ndist=1022 nq=3452
+  K=10  tables=8: recall=0.1040 qps=4077.8 mean=0.245ms p95=0.627ms ndist=1981 nq=3452
+  K=10  tables=16: recall=0.1845 qps=2418.0 mean=0.414ms p95=0.847ms ndist=3223 nq=3452
+  K=10  tables=32: recall=0.3224 qps=1233.4 mean=0.811ms p95=1.408ms ndist=6392 nq=3452
+  K=10  tables=64: recall=0.5116 qps=601.6 mean=1.662ms p95=2.786ms ndist=12882 nq=3452
+[20261203T221837Z-37f237c9] lsh n=1000000 d=384 params={"L":64,"k":16,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 10.632s, index 757.6 MiB, peak RSS 2.36 GiB
+  K=10  tables=1: recall=0.0154 qps=20882.4 mean=0.048ms p95=0.191ms ndist=307 nq=3452
+  K=10  tables=2: recall=0.0337 qps=7242.2 mean=0.138ms p95=0.493ms ndist=926 nq=3452
+  K=10  tables=4: recall=0.0789 qps=2159.9 mean=0.463ms p95=1.650ms ndist=3399 nq=3452
+  K=10  tables=8: recall=0.1511 qps=1091.1 mean=0.916ms p95=2.542ms ndist=6597 nq=3452
+  K=10  tables=16: recall=0.2617 qps=676.8 mean=1.478ms p95=3.156ms ndist=10732 nq=3452
+  K=10  tables=32: recall=0.4352 qps=341.1 mean=2.932ms p95=5.131ms ndist=21299 nq=3452
+  K=10  tables=64: recall=0.6452 qps=170.1 mean=5.879ms p95=9.996ms ndist=42950 nq=3452
+[20261203T221929Z-44fc1a10] lsh n=2681468 d=384 params={"L":64,"k":16,"max_candidates":null,"seed":553,"w":3.0} data=real threads=1: build 28.843s, index 2001.9 MiB, peak RSS 5.99 GiB
+  K=1   tables=1: recall=0.0353 qps=7048.1 mean=0.142ms p95=0.663ms ndist=821 nq=3452
+  K=1   tables=2: recall=0.0704 qps=2348.8 mean=0.426ms p95=1.631ms ndist=2480 nq=3452
+  K=1   tables=4: recall=0.1579 qps=702.9 mean=1.423ms p95=5.234ms ndist=9102 nq=3452
+  K=1   tables=8: recall=0.2955 qps=375.7 mean=2.662ms p95=7.569ms ndist=17670 nq=3452
+  K=1   tables=16: recall=0.4777 qps=233.5 mean=4.282ms p95=9.249ms ndist=28760 nq=3452
+  K=1   tables=32: recall=0.6924 qps=119.0 mean=8.401ms p95=14.782ms ndist=57096 nq=3452
+  K=1   tables=64: recall=0.8751 qps=59.8 mean=16.725ms p95=28.178ms ndist=115196 nq=3452
+  K=10  tables=1: recall=0.0218 qps=6552.6 mean=0.153ms p95=0.733ms ndist=821 nq=3452
+  K=10  tables=2: recall=0.0455 qps=2195.5 mean=0.455ms p95=1.780ms ndist=2480 nq=3452
+  K=10  tables=4: recall=0.1060 qps=693.0 mean=1.443ms p95=5.234ms ndist=9102 nq=3452
+  K=10  tables=8: recall=0.2011 qps=375.4 mean=2.664ms p95=7.580ms ndist=17670 nq=3452
+  K=10  tables=16: recall=0.3381 qps=231.9 mean=4.311ms p95=9.328ms ndist=28760 nq=3452
+  K=10  tables=32: recall=0.5362 qps=118.1 mean=8.469ms p95=14.898ms ndist=57096 nq=3452
+  K=10  tables=64: recall=0.7464 qps=59.4 mean=16.837ms p95=28.443ms ndist=115196 nq=3452
+  K=100 tables=1: recall=0.0097 qps=7046.8 mean=0.142ms p95=0.664ms ndist=821 nq=3452
+  K=100 tables=2: recall=0.0213 qps=2334.2 mean=0.428ms p95=1.617ms ndist=2480 nq=3452
+  K=100 tables=4: recall=0.0513 qps=701.2 mean=1.426ms p95=5.197ms ndist=9102 nq=3452
+  K=100 tables=8: recall=0.1026 qps=372.8 mean=2.682ms p95=7.638ms ndist=17670 nq=3452
+  K=100 tables=16: recall=0.1814 qps=231.8 mean=4.314ms p95=9.335ms ndist=28760 nq=3452
+  K=100 tables=32: recall=0.3178 qps=118.1 mean=8.466ms p95=14.843ms ndist=57096 nq=3452
+  K=100 tables=64: recall=0.5057 qps=59.6 mean=16.781ms p95=28.348ms ndist=115196 nq=3452
+[20261203T222556Z-d740a9cf] lsh n=10000 d=384 params={"L":64,"k":20,"max_candidates":null,"seed":553,"w":4.0} data=real threads=1: build 0.120s, index 9.5 MiB, peak RSS 0.24 GiB
+  K=10  tables=1: recall=0.0030 qps=202281.0 mean=0.005ms p95=0.007ms ndist=3 nq=3452
+  K=10  tables=2: recall=0.0077 qps=168570.0 mean=0.006ms p95=0.009ms ndist=11 nq=3452
+  K=10  tables=4: recall=0.0221 qps=68452.0 mean=0.015ms p95=0.026ms ndist=38 nq=3452
+  K=10  tables=8: recall=0.0516 qps=56135.5 mean=0.018ms p95=0.032ms ndist=104 nq=3452
+  K=10  tables=16: recall=0.1211 qps=32474.1 mean=0.031ms p95=0.050ms ndist=260 nq=3452
+  K=10  tables=32: recall=0.2080 qps=20403.0 mean=0.049ms p95=0.071ms ndist=442 nq=3452
+  K=10  tables=64: recall=0.3666 qps=10873.4 mean=0.092ms p95=0.126ms ndist=882 nq=3452
+[20261203T222557Z-a6b316be] lsh n=30000 d=384 params={"L":64,"k":20,"max_candidates":null,"seed":553,"w":4.0} data=real threads=1: build 0.351s, index 24.6 MiB, peak RSS 0.31 GiB
+  K=10  tables=1: recall=0.0039 qps=186126.1 mean=0.005ms p95=0.009ms ndist=10 nq=3452
+  K=10  tables=2: recall=0.0105 qps=139128.9 mean=0.007ms p95=0.013ms ndist=31 nq=3452
+  K=10  tables=4: recall=0.0298 qps=70689.0 mean=0.014ms p95=0.030ms ndist=112 nq=3452
+  K=10  tables=8: recall=0.0706 qps=32756.9 mean=0.031ms p95=0.067ms ndist=311 nq=3452
+  K=10  tables=16: recall=0.1594 qps=14905.9 mean=0.067ms p95=0.120ms ndist=780 nq=3452
+  K=10  tables=32: recall=0.2654 qps=8755.8 mean=0.114ms p95=0.178ms ndist=1326 nq=3452
+  K=10  tables=64: recall=0.4465 qps=4605.6 mean=0.217ms p95=0.306ms ndist=2647 nq=3452
+[20261203T222600Z-a2804964] lsh n=100000 d=384 params={"L":64,"k":20,"max_candidates":null,"seed":553,"w":4.0} data=real threads=1: build 1.134s, index 77.9 MiB, peak RSS 0.45 GiB
+  K=10  tables=1: recall=0.0071 qps=118791.6 mean=0.008ms p95=0.021ms ndist=36 nq=3452
+  K=10  tables=2: recall=0.0178 qps=62221.3 mean=0.016ms p95=0.040ms ndist=105 nq=3452
+  K=10  tables=4: recall=0.0475 qps=24877.1 mean=0.040ms p95=0.100ms ndist=376 nq=3452
+  K=10  tables=8: recall=0.1015 qps=8449.1 mean=0.118ms p95=0.281ms ndist=1045 nq=3452
+  K=10  tables=16: recall=0.2169 qps=3808.3 mean=0.263ms p95=0.510ms ndist=2604 nq=3452
+  K=10  tables=32: recall=0.3528 qps=2129.9 mean=0.469ms p95=0.770ms ndist=4423 nq=3452
+  K=10  tables=64: recall=0.5594 qps=1072.2 mean=0.933ms p95=1.373ms ndist=8835 nq=3452
+[20261203T222608Z-4769acd5] lsh n=300000 d=384 params={"L":64,"k":20,"max_candidates":null,"seed":553,"w":4.0} data=real threads=1: build 3.415s, index 231.9 MiB, peak RSS 0.84 GiB
+  K=10  tables=1: recall=0.0108 qps=61003.9 mean=0.016ms p95=0.053ms ndist=107 nq=3452
+  K=10  tables=2: recall=0.0265 qps=23555.8 mean=0.042ms p95=0.127ms ndist=314 nq=3452
+  K=10  tables=4: recall=0.0663 qps=7286.6 mean=0.137ms p95=0.382ms ndist=1124 nq=3452
+  K=10  tables=8: recall=0.1385 qps=2646.1 mean=0.378ms p95=0.949ms ndist=3133 nq=3452
+  K=10  tables=16: recall=0.2820 qps=1061.2 mean=0.942ms p95=1.901ms ndist=7819 nq=3452
+  K=10  tables=32: recall=0.4482 qps=610.0 mean=1.639ms p95=2.777ms ndist=13275 nq=3452
+  K=10  tables=64: recall=0.6643 qps=301.1 mean=3.321ms p95=4.972ms ndist=26527 nq=3452
+[20261203T222634Z-5c9e9c95] lsh n=1000000 d=384 params={"L":64,"k":20,"max_candidates":null,"seed":553,"w":4.0} data=real threads=1: build 11.635s, index 757.9 MiB, peak RSS 2.36 GiB
+  K=10  tables=1: recall=0.0163 qps=17963.0 mean=0.056ms p95=0.232ms ndist=357 nq=3452
+  K=10  tables=2: recall=0.0391 qps=6464.1 mean=0.155ms p95=0.521ms ndist=1045 nq=3452
+  K=10  tables=4: recall=0.0942 qps=1930.8 mean=0.518ms p95=1.637ms ndist=3740 nq=3452
+  K=10  tables=8: recall=0.1933 qps=715.4 mean=1.398ms p95=3.901ms ndist=10422 nq=3452
+  K=10  tables=16: recall=0.3707 qps=286.5 mean=3.490ms p95=7.231ms ndist=26016 nq=3452
+  K=10  tables=32: recall=0.5637 qps=169.5 mean=5.898ms p95=10.154ms ndist=44183 nq=3452
+  K=10  tables=64: recall=0.7797 qps=83.0 mean=12.045ms p95=18.026ms ndist=88399 nq=3452
+[20261203T222808Z-3c82069c] lsh n=2681468 d=384 params={"L":64,"k":20,"max_candidates":null,"seed":553,"w":4.0} data=real threads=1: build 32.258s, index 2002.3 MiB, peak RSS 5.99 GiB
+  K=1   tables=1: recall=0.0351 qps=6202.5 mean=0.161ms p95=0.741ms ndist=958 nq=3452
+  K=1   tables=2: recall=0.0855 qps=2061.5 mean=0.485ms p95=1.672ms ndist=2800 nq=3452
+  K=1   tables=4: recall=0.1866 qps=578.1 mean=1.730ms p95=5.532ms ndist=10026 nq=3452
+  K=1   tables=8: recall=0.3528 qps=242.1 mean=4.130ms p95=11.825ms ndist=27908 nq=3452
+  K=1   tables=16: recall=0.6023 qps=100.3 mean=9.970ms p95=20.577ms ndist=69743 nq=3452
+  K=1   tables=32: recall=0.7992 qps=59.0 mean=16.949ms p95=28.790ms ndist=118456 nq=3452
+  K=1   tables=64: recall=0.9342 qps=29.4 mean=33.987ms p95=50.930ms ndist=237069 nq=3452
+  K=10  tables=1: recall=0.0237 qps=6255.5 mean=0.160ms p95=0.716ms ndist=958 nq=3452
+  K=10  tables=2: recall=0.0544 qps=2060.9 mean=0.485ms p95=1.711ms ndist=2800 nq=3452
+  K=10  tables=4: recall=0.1267 qps=653.4 mean=1.530ms p95=4.926ms ndist=10026 nq=3452
+  K=10  tables=8: recall=0.2504 qps=241.0 mean=4.150ms p95=11.896ms ndist=27908 nq=3452
+  K=10  tables=16: recall=0.4579 qps=100.5 mean=9.949ms p95=20.442ms ndist=69743 nq=3452
+  K=10  tables=32: recall=0.6620 qps=59.3 mean=16.859ms p95=28.560ms ndist=118456 nq=3452
+  K=10  tables=64: recall=0.8548 qps=29.4 mean=33.985ms p95=50.854ms ndist=237069 nq=3452
+  K=100 tables=1: recall=0.0110 qps=6130.0 mean=0.163ms p95=0.732ms ndist=958 nq=3452
+  K=100 tables=2: recall=0.0253 qps=2029.0 mean=0.493ms p95=1.689ms ndist=2800 nq=3452
+  K=100 tables=4: recall=0.0640 qps=647.2 mean=1.545ms p95=4.986ms ndist=10026 nq=3452
+  K=100 tables=8: recall=0.1358 qps=246.2 mean=4.062ms p95=11.767ms ndist=27908 nq=3452
+  K=100 tables=16: recall=0.2771 qps=98.7 mean=10.128ms p95=20.821ms ndist=69743 nq=3452
+  K=100 tables=32: recall=0.4387 qps=58.8 mean=17.015ms p95=28.885ms ndist=118456 nq=3452
+  K=100 tables=64: recall=0.6587 qps=29.5 mean=33.908ms p95=50.660ms ndist=237069 nq=3452
+[20261203T224023Z-7c3a1cae] lsh n=10000 d=384 params={"L":64,"k":32,"max_candidates":null,"seed":553,"w":2.64} data=real threads=1: build 0.174s, index 10.7 MiB, peak RSS 0.27 GiB
+  K=10  tables=1: recall=0.0000 qps=175229.0 mean=0.006ms p95=0.007ms ndist=0 nq=3452
+  K=10  tables=2: recall=0.0001 qps=201031.9 mean=0.005ms p95=0.006ms ndist=0 nq=3452
+  K=10  tables=4: recall=0.0001 qps=155633.5 mean=0.006ms p95=0.008ms ndist=0 nq=3452
+  K=10  tables=8: recall=0.0001 qps=100445.3 mean=0.010ms p95=0.012ms ndist=0 nq=3452
+  K=10  tables=16: recall=0.0001 qps=64855.8 mean=0.015ms p95=0.017ms ndist=0 nq=3452
+  K=10  tables=32: recall=0.0002 qps=41216.7 mean=0.024ms p95=0.031ms ndist=0 nq=3452
+  K=10  tables=64: recall=0.0005 qps=24901.4 mean=0.040ms p95=0.052ms ndist=0 nq=3452
+[20261203T224024Z-0e90736f] lsh n=30000 d=384 params={"L":64,"k":32,"max_candidates":null,"seed":553,"w":2.64} data=real threads=1: build 0.507s, index 25.7 MiB, peak RSS 0.35 GiB
+  K=10  tables=1: recall=0.0000 qps=178432.8 mean=0.006ms p95=0.008ms ndist=0 nq=3452
+  K=10  tables=2: recall=0.0001 qps=108905.8 mean=0.009ms p95=0.013ms ndist=0 nq=3452
+  K=10  tables=4: recall=0.0002 qps=109286.6 mean=0.009ms p95=0.012ms ndist=0 nq=3452
+  K=10  tables=8: recall=0.0002 qps=98522.5 mean=0.010ms p95=0.011ms ndist=0 nq=3452
+  K=10  tables=16: recall=0.0003 qps=63014.1 mean=0.016ms p95=0.019ms ndist=0 nq=3452
+  K=10  tables=32: recall=0.0004 qps=40266.9 mean=0.025ms p95=0.034ms ndist=0 nq=3452
+  K=10  tables=64: recall=0.0012 qps=20520.9 mean=0.049ms p95=0.062ms ndist=0 nq=3452
+[20261203T224026Z-bd60e78c] lsh n=100000 d=384 params={"L":64,"k":32,"max_candidates":null,"seed":553,"w":2.64} data=real threads=1: build 1.630s, index 79.0 MiB, peak RSS 0.50 GiB
+  K=10  tables=1: recall=0.0000 qps=168285.7 mean=0.006ms p95=0.006ms ndist=0 nq=3452
+  K=10  tables=2: recall=0.0001 qps=193693.6 mean=0.005ms p95=0.005ms ndist=0 nq=3452
+  K=10  tables=4: recall=0.0002 qps=150665.9 mean=0.007ms p95=0.007ms ndist=0 nq=3452
+  K=10  tables=8: recall=0.0003 qps=91007.2 mean=0.011ms p95=0.012ms ndist=0 nq=3452
+  K=10  tables=16: recall=0.0007 qps=55956.1 mean=0.018ms p95=0.021ms ndist=0 nq=3452
+  K=10  tables=32: recall=0.0012 qps=33677.3 mean=0.030ms p95=0.038ms ndist=0 nq=3452
+  K=10  tables=64: recall=0.0023 qps=22771.7 mean=0.044ms p95=0.057ms ndist=0 nq=3452
+[20261203T224028Z-5ca24861] lsh n=300000 d=384 params={"L":64,"k":32,"max_candidates":null,"seed":553,"w":2.64} data=real threads=1: build 5.054s, index 233.0 MiB, peak RSS 0.87 GiB
+  K=10  tables=1: recall=0.0001 qps=187298.4 mean=0.005ms p95=0.007ms ndist=0 nq=3452
+  K=10  tables=2: recall=0.0002 qps=199845.7 mean=0.005ms p95=0.006ms ndist=0 nq=3452
+  K=10  tables=4: recall=0.0004 qps=164648.3 mean=0.006ms p95=0.007ms ndist=0 nq=3452
+  K=10  tables=8: recall=0.0008 qps=94043.0 mean=0.011ms p95=0.012ms ndist=0 nq=3452
+  K=10  tables=16: recall=0.0014 qps=64099.4 mean=0.016ms p95=0.020ms ndist=0 nq=3452
+  K=10  tables=32: recall=0.0028 qps=39356.1 mean=0.025ms p95=0.032ms ndist=1 nq=3452
+  K=10  tables=64: recall=0.0055 qps=23655.8 mean=0.042ms p95=0.055ms ndist=1 nq=3452
+[20261203T224034Z-6c7c755a] lsh n=1000000 d=384 params={"L":64,"k":32,"max_candidates":null,"seed":553,"w":2.64} data=real threads=1: build 17.263s, index 759.1 MiB, peak RSS 2.39 GiB
+  K=10  tables=1: recall=0.0002 qps=175351.7 mean=0.006ms p95=0.007ms ndist=0 nq=3452
+  K=10  tables=2: recall=0.0006 qps=196084.9 mean=0.005ms p95=0.006ms ndist=0 nq=3452
+  K=10  tables=4: recall=0.0010 qps=154317.4 mean=0.006ms p95=0.008ms ndist=0 nq=3452
+  K=10  tables=8: recall=0.0022 qps=95860.8 mean=0.010ms p95=0.015ms ndist=0 nq=3452
+  K=10  tables=16: recall=0.0038 qps=62212.1 mean=0.016ms p95=0.020ms ndist=1 nq=3452
+  K=10  tables=32: recall=0.0070 qps=39533.3 mean=0.025ms p95=0.033ms ndist=2 nq=3452
+  K=10  tables=64: recall=0.0126 qps=23078.2 mean=0.043ms p95=0.056ms ndist=4 nq=3452
+[20261203T224053Z-942d252a] lsh n=2681468 d=384 params={"L":64,"k":32,"max_candidates":null,"seed":553,"w":2.64} data=real threads=1: build 46.973s, index 2003.5 MiB, peak RSS 6.08 GiB
+  K=1   tables=1: recall=0.0009 qps=161524.6 mean=0.006ms p95=0.008ms ndist=0 nq=3452
+  K=1   tables=2: recall=0.0017 qps=190311.1 mean=0.005ms p95=0.007ms ndist=0 nq=3452
+  K=1   tables=4: recall=0.0026 qps=143431.6 mean=0.007ms p95=0.009ms ndist=1 nq=3452
+  K=1   tables=8: recall=0.0075 qps=87500.6 mean=0.011ms p95=0.015ms ndist=1 nq=3452
+  K=1   tables=16: recall=0.0185 qps=51791.8 mean=0.019ms p95=0.027ms ndist=3 nq=3452
+  K=1   tables=32: recall=0.0339 qps=35082.9 mean=0.029ms p95=0.037ms ndist=5 nq=3452
+  K=1   tables=64: recall=0.0689 qps=20201.4 mean=0.050ms p95=0.066ms ndist=11 nq=3452
+  K=10  tables=1: recall=0.0003 qps=162312.7 mean=0.006ms p95=0.008ms ndist=0 nq=3452
+  K=10  tables=2: recall=0.0008 qps=189167.0 mean=0.005ms p95=0.007ms ndist=0 nq=3452
+  K=10  tables=4: recall=0.0014 qps=145239.9 mean=0.007ms p95=0.009ms ndist=1 nq=3452
+  K=10  tables=8: recall=0.0033 qps=89185.3 mean=0.011ms p95=0.014ms ndist=1 nq=3452
+  K=10  tables=16: recall=0.0067 qps=55110.7 mean=0.018ms p95=0.023ms ndist=3 nq=3452
+  K=10  tables=32: recall=0.0127 qps=35872.1 mean=0.028ms p95=0.037ms ndist=5 nq=3452
+  K=10  tables=64: recall=0.0239 qps=20681.2 mean=0.048ms p95=0.061ms ndist=11 nq=3452
+  K=100 tables=1: recall=0.0001 qps=161727.6 mean=0.006ms p95=0.007ms ndist=0 nq=3452
+  K=100 tables=2: recall=0.0002 qps=197332.0 mean=0.005ms p95=0.006ms ndist=0 nq=3452
+  K=100 tables=4: recall=0.0003 qps=139696.7 mean=0.007ms p95=0.009ms ndist=1 nq=3452
+  K=100 tables=8: recall=0.0007 qps=88355.9 mean=0.011ms p95=0.015ms ndist=1 nq=3452
+  K=100 tables=16: recall=0.0014 qps=53656.8 mean=0.019ms p95=0.024ms ndist=3 nq=3452
+  K=100 tables=32: recall=0.0027 qps=35503.6 mean=0.028ms p95=0.038ms ndist=5 nq=3452
+  K=100 tables=64: recall=0.0052 qps=20143.2 mean=0.050ms p95=0.063ms ndist=11 nq=3452

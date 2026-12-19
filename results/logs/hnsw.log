@@ -1,0 +1,198 @@
+[hnsw] inserted 10,000/10,000  1.2 s  build_ndist 24,957,936
+[20261203T202613Z-cd8730c6] hnsw n=10000: cumulative build 1.2s, index 1.4 MiB
+  K=10  ef=10: recall=0.8022 qps=66791.4 ndist=302
+  K=10  ef=20: recall=0.9003 qps=43805.1 ndist=461
+  K=10  ef=40: recall=0.9598 qps=26550.2 ndist=753
+  K=10  ef=80: recall=0.9874 qps=15314.3 ndist=1266
+  K=10  ef=160: recall=0.9973 qps=8671.0 ndist=2128
+  K=10  ef=320: recall=0.9995 qps=4794.5 ndist=3498
+  K=10  ef=640: recall=0.9999 qps=2747.8 ndist=5475
+[hnsw] inserted 30,000/30,000  3.1 s  build_ndist 93,298,153
+[20261203T202613Z-cd8730c6] hnsw n=30000: cumulative build 4.2s, index 4.1 MiB
+  K=10  ef=10: recall=0.7988 qps=56938.4 ndist=330
+  K=10  ef=20: recall=0.8909 qps=38762.2 ndist=498
+  K=10  ef=40: recall=0.9475 qps=22908.8 ndist=811
+  K=10  ef=80: recall=0.9804 qps=13705.0 ndist=1380
+  K=10  ef=160: recall=0.9938 qps=7706.8 ndist=2383
+  K=10  ef=320: recall=0.9984 qps=4191.4 ndist=4090
+  K=10  ef=640: recall=0.9997 qps=2293.4 ndist=6919
+[hnsw] inserted 50,000/100,000  3.5 s  build_ndist 167,030,189
+[hnsw] inserted 70,000/100,000  7.9 s  build_ndist 243,112,456
+[hnsw] inserted 90,000/100,000  13.1 s  build_ndist 320,838,163
+[hnsw] inserted 100,000/100,000  15.9 s  build_ndist 360,216,320
+[20261203T202613Z-cd8730c6] hnsw n=100000: cumulative build 20.2s, index 13.7 MiB
+  K=10  ef=10: recall=0.8101 qps=34478.6 ndist=354
+  K=10  ef=20: recall=0.8929 qps=22927.3 ndist=527
+  K=10  ef=40: recall=0.9460 qps=13980.0 ndist=851
+  K=10  ef=80: recall=0.9760 qps=7960.8 ndist=1456
+  K=10  ef=160: recall=0.9909 qps=4485.5 ndist=2558
+  K=10  ef=320: recall=0.9968 qps=2390.6 ndist=4514
+  K=10  ef=640: recall=0.9989 qps=1326.0 ndist=7912
+[hnsw] inserted 120,000/300,000  6.0 s  build_ndist 439,543,601
+[hnsw] inserted 140,000/300,000  12.5 s  build_ndist 519,285,060
+[hnsw] inserted 160,000/300,000  19.2 s  build_ndist 599,849,929
+[hnsw] inserted 180,000/300,000  26.0 s  build_ndist 680,400,039
+[hnsw] inserted 200,000/300,000  33.0 s  build_ndist 761,476,453
+[hnsw] inserted 220,000/300,000  40.2 s  build_ndist 842,656,023
+[hnsw] inserted 240,000/300,000  47.6 s  build_ndist 924,636,570
+[hnsw] inserted 260,000/300,000  55.1 s  build_ndist 1,006,628,701
+[hnsw] inserted 280,000/300,000  62.6 s  build_ndist 1,088,552,555
+[hnsw] inserted 300,000/300,000  70.2 s  build_ndist 1,170,631,739
+[20261203T202613Z-cd8730c6] hnsw n=300000: cumulative build 90.3s, index 41.0 MiB
+  K=10  ef=10: recall=0.8385 qps=24833.7 ndist=371
+  K=10  ef=20: recall=0.9136 qps=16761.1 ndist=542
+  K=10  ef=40: recall=0.9570 qps=9774.5 ndist=864
+  K=10  ef=80: recall=0.9804 qps=5954.2 ndist=1471
+  K=10  ef=160: recall=0.9906 qps=3318.8 ndist=2607
+  K=10  ef=320: recall=0.9963 qps=1781.1 ndist=4692
+  K=10  ef=640: recall=0.9986 qps=972.9 ndist=8434
+[hnsw] inserted 320,000/1,000,000  8.0 s  build_ndist 1,252,878,395
+[hnsw] inserted 340,000/1,000,000  16.7 s  build_ndist 1,335,119,445
+[hnsw] inserted 360,000/1,000,000  25.0 s  build_ndist 1,417,609,010
+[hnsw] inserted 380,000/1,000,000  33.5 s  build_ndist 1,499,993,425
+[hnsw] inserted 400,000/1,000,000  42.2 s  build_ndist 1,582,629,038
+[hnsw] inserted 420,000/1,000,000  51.0 s  build_ndist 1,665,323,822
+[hnsw] inserted 440,000/1,000,000  59.6 s  build_ndist 1,747,941,184
+[hnsw] inserted 460,000/1,000,000  68.2 s  build_ndist 1,830,279,178
+[hnsw] inserted 480,000/1,000,000  77.1 s  build_ndist 1,912,932,813
+[hnsw] inserted 500,000/1,000,000  86.0 s  build_ndist 1,995,508,907
+[hnsw] inserted 520,000/1,000,000  94.7 s  build_ndist 2,077,738,213
+[hnsw] inserted 540,000/1,000,000  104.3 s  build_ndist 2,160,319,550
+[hnsw] inserted 560,000/1,000,000  113.2 s  build_ndist 2,242,743,914
+[hnsw] inserted 580,000/1,000,000  122.6 s  build_ndist 2,325,294,669
+[hnsw] inserted 600,000/1,000,000  131.4 s  build_ndist 2,407,622,987
+[hnsw] inserted 620,000/1,000,000  140.2 s  build_ndist 2,490,015,661
+[hnsw] inserted 640,000/1,000,000  149.0 s  build_ndist 2,571,806,655
+[hnsw] inserted 660,000/1,000,000  157.9 s  build_ndist 2,654,327,463
+[hnsw] inserted 680,000/1,000,000  166.7 s  build_ndist 2,736,701,905
+[hnsw] inserted 700,000/1,000,000  175.7 s  build_ndist 2,819,047,397
+[hnsw] inserted 720,000/1,000,000  184.7 s  build_ndist 2,901,228,578
+[hnsw] inserted 740,000/1,000,000  193.7 s  build_ndist 2,983,654,022
+[hnsw] inserted 760,000/1,000,000  202.8 s  build_ndist 3,065,750,345
+[hnsw] inserted 780,000/1,000,000  212.0 s  build_ndist 3,147,874,145
+[hnsw] inserted 800,000/1,000,000  221.2 s  build_ndist 3,229,959,892
+[hnsw] inserted 820,000/1,000,000  230.3 s  build_ndist 3,312,019,347
+[hnsw] inserted 840,000/1,000,000  239.5 s  build_ndist 3,393,685,485
+[hnsw] inserted 860,000/1,000,000  248.9 s  build_ndist 3,475,469,110
+[hnsw] inserted 880,000/1,000,000  258.1 s  build_ndist 3,557,608,928
+[hnsw] inserted 900,000/1,000,000  267.5 s  build_ndist 3,639,761,095
+[hnsw] inserted 920,000/1,000,000  276.8 s  build_ndist 3,721,476,465
+[hnsw] inserted 940,000/1,000,000  286.1 s  build_ndist 3,803,447,055
+[hnsw] inserted 960,000/1,000,000  295.4 s  build_ndist 3,885,334,736
+[hnsw] inserted 980,000/1,000,000  304.6 s  build_ndist 3,967,452,774
+[hnsw] inserted 1,000,000/1,000,000  314.1 s  build_ndist 4,049,285,772
+[20261203T202613Z-cd8730c6] hnsw n=1000000: cumulative build 404.5s, index 136.9 MiB
+  K=10  ef=10: recall=0.8566 qps=19827.5 ndist=381
+  K=10  ef=20: recall=0.9276 qps=13716.8 ndist=546
+  K=10  ef=40: recall=0.9644 qps=8475.8 ndist=853
+  K=10  ef=80: recall=0.9820 qps=5000.5 ndist=1430
+  K=10  ef=160: recall=0.9919 qps=2865.1 ndist=2527
+  K=10  ef=320: recall=0.9960 qps=1581.7 ndist=4605
+  K=10  ef=640: recall=0.9981 qps=810.3 ndist=8472
+[hnsw] inserted 1,020,000/2,681,468  9.4 s  build_ndist 4,131,046,318
+[hnsw] inserted 1,040,000/2,681,468  18.6 s  build_ndist 4,212,558,921
+[hnsw] inserted 1,060,000/2,681,468  28.0 s  build_ndist 4,294,105,248
+[hnsw] inserted 1,080,000/2,681,468  37.3 s  build_ndist 4,375,760,110
+[hnsw] inserted 1,100,000/2,681,468  46.6 s  build_ndist 4,457,325,759
+[hnsw] inserted 1,120,000/2,681,468  56.0 s  build_ndist 4,539,174,325
+[hnsw] inserted 1,140,000/2,681,468  65.2 s  build_ndist 4,620,221,684
+[hnsw] inserted 1,160,000/2,681,468  74.7 s  build_ndist 4,701,606,240
+[hnsw] inserted 1,180,000/2,681,468  84.0 s  build_ndist 4,782,918,108
+[hnsw] inserted 1,200,000/2,681,468  93.5 s  build_ndist 4,864,220,905
+[hnsw] inserted 1,220,000/2,681,468  103.0 s  build_ndist 4,945,710,225
+[hnsw] inserted 1,240,000/2,681,468  112.5 s  build_ndist 5,026,742,428
+[hnsw] inserted 1,260,000/2,681,468  122.1 s  build_ndist 5,108,107,845
+[hnsw] inserted 1,280,000/2,681,468  131.5 s  build_ndist 5,189,034,756
+[hnsw] inserted 1,300,000/2,681,468  141.0 s  build_ndist 5,269,946,937
+[hnsw] inserted 1,320,000/2,681,468  150.5 s  build_ndist 5,350,510,710
+[hnsw] inserted 1,340,000/2,681,468  160.0 s  build_ndist 5,431,430,794
+[hnsw] inserted 1,360,000/2,681,468  169.6 s  build_ndist 5,512,124,343
+[hnsw] inserted 1,380,000/2,681,468  179.1 s  build_ndist 5,592,796,946
+[hnsw] inserted 1,400,000/2,681,468  188.6 s  build_ndist 5,673,312,599
+[hnsw] inserted 1,420,000/2,681,468  198.4 s  build_ndist 5,754,052,274
+[hnsw] inserted 1,440,000/2,681,468  208.1 s  build_ndist 5,834,824,583
+[hnsw] inserted 1,460,000/2,681,468  217.7 s  build_ndist 5,915,348,286
+[hnsw] inserted 1,480,000/2,681,468  226.8 s  build_ndist 5,995,479,843
+[hnsw] inserted 1,500,000/2,681,468  235.9 s  build_ndist 6,075,833,139
+[hnsw] inserted 1,520,000/2,681,468  245.4 s  build_ndist 6,156,066,242
+[hnsw] inserted 1,540,000/2,681,468  255.3 s  build_ndist 6,236,129,894
+[hnsw] inserted 1,560,000/2,681,468  264.5 s  build_ndist 6,316,597,685
+[hnsw] inserted 1,580,000/2,681,468  273.8 s  build_ndist 6,397,014,859
+[hnsw] inserted 1,600,000/2,681,468  282.8 s  build_ndist 6,476,746,133
+[hnsw] inserted 1,620,000/2,681,468  291.8 s  build_ndist 6,556,681,020
+[hnsw] inserted 1,640,000/2,681,468  300.9 s  build_ndist 6,636,225,525
+[hnsw] inserted 1,660,000/2,681,468  310.0 s  build_ndist 6,716,424,003
+[hnsw] inserted 1,680,000/2,681,468  319.1 s  build_ndist 6,796,283,290
+[hnsw] inserted 1,700,000/2,681,468  328.2 s  build_ndist 6,876,284,008
+[hnsw] inserted 1,720,000/2,681,468  337.2 s  build_ndist 6,955,930,285
+[hnsw] inserted 1,740,000/2,681,468  346.4 s  build_ndist 7,035,345,293
+[hnsw] inserted 1,760,000/2,681,468  355.5 s  build_ndist 7,114,845,035
+[hnsw] inserted 1,780,000/2,681,468  364.6 s  build_ndist 7,194,244,437
+[hnsw] inserted 1,800,000/2,681,468  373.9 s  build_ndist 7,273,746,034
+[hnsw] inserted 1,820,000/2,681,468  383.3 s  build_ndist 7,353,186,793
+[hnsw] inserted 1,840,000/2,681,468  392.4 s  build_ndist 7,432,573,272
+[hnsw] inserted 1,860,000/2,681,468  401.7 s  build_ndist 7,512,111,113
+[hnsw] inserted 1,880,000/2,681,468  410.9 s  build_ndist 7,591,176,455
+[hnsw] inserted 1,900,000/2,681,468  420.5 s  build_ndist 7,670,528,978
+[hnsw] inserted 1,920,000/2,681,468  429.7 s  build_ndist 7,749,882,207
+[hnsw] inserted 1,940,000/2,681,468  439.0 s  build_ndist 7,828,787,780
+[hnsw] inserted 1,960,000/2,681,468  448.2 s  build_ndist 7,907,546,379
+[hnsw] inserted 1,980,000/2,681,468  457.5 s  build_ndist 7,986,563,227
+[hnsw] inserted 2,000,000/2,681,468  466.9 s  build_ndist 8,065,851,647
+[hnsw] inserted 2,020,000/2,681,468  476.1 s  build_ndist 8,144,714,246
+[hnsw] inserted 2,040,000/2,681,468  485.4 s  build_ndist 8,223,587,475
+[hnsw] inserted 2,060,000/2,681,468  494.8 s  build_ndist 8,302,568,257
+[hnsw] inserted 2,080,000/2,681,468  504.2 s  build_ndist 8,381,341,561
+[hnsw] inserted 2,100,000/2,681,468  513.5 s  build_ndist 8,460,233,912
+[hnsw] inserted 2,120,000/2,681,468  522.7 s  build_ndist 8,539,003,402
+[hnsw] inserted 2,140,000/2,681,468  532.1 s  build_ndist 8,617,363,589
+[hnsw] inserted 2,160,000/2,681,468  541.6 s  build_ndist 8,695,736,533
+[hnsw] inserted 2,180,000/2,681,468  550.8 s  build_ndist 8,774,039,403
+[hnsw] inserted 2,200,000/2,681,468  560.2 s  build_ndist 8,852,630,943
+[hnsw] inserted 2,220,000/2,681,468  569.5 s  build_ndist 8,930,998,713
+[hnsw] inserted 2,240,000/2,681,468  578.9 s  build_ndist 9,009,451,599
+[hnsw] inserted 2,260,000/2,681,468  588.2 s  build_ndist 9,087,832,868
+[hnsw] inserted 2,280,000/2,681,468  597.5 s  build_ndist 9,165,885,560
+[hnsw] inserted 2,300,000/2,681,468  606.9 s  build_ndist 9,244,193,043
+[hnsw] inserted 2,320,000/2,681,468  616.4 s  build_ndist 9,322,237,779
+[hnsw] inserted 2,340,000/2,681,468  625.8 s  build_ndist 9,400,210,753
+[hnsw] inserted 2,360,000/2,681,468  635.1 s  build_ndist 9,478,215,523
+[hnsw] inserted 2,380,000/2,681,468  644.5 s  build_ndist 9,555,723,028
+[hnsw] inserted 2,400,000/2,681,468  653.9 s  build_ndist 9,633,778,930
+[hnsw] inserted 2,420,000/2,681,468  663.4 s  build_ndist 9,711,609,103
+[hnsw] inserted 2,440,000/2,681,468  672.9 s  build_ndist 9,789,331,153
+[hnsw] inserted 2,460,000/2,681,468  682.3 s  build_ndist 9,867,079,613
+[hnsw] inserted 2,480,000/2,681,468  691.8 s  build_ndist 9,944,675,513
+[hnsw] inserted 2,500,000/2,681,468  701.3 s  build_ndist 10,022,629,066
+[hnsw] inserted 2,520,000/2,681,468  710.7 s  build_ndist 10,100,421,521
+[hnsw] inserted 2,540,000/2,681,468  720.2 s  build_ndist 10,178,037,525
+[hnsw] inserted 2,560,000/2,681,468  729.7 s  build_ndist 10,255,585,814
+[hnsw] inserted 2,580,000/2,681,468  739.2 s  build_ndist 10,333,027,373
+[hnsw] inserted 2,600,000/2,681,468  748.6 s  build_ndist 10,410,004,287
+[hnsw] inserted 2,620,000/2,681,468  758.1 s  build_ndist 10,487,567,296
+[hnsw] inserted 2,640,000/2,681,468  767.6 s  build_ndist 10,564,837,778
+[hnsw] inserted 2,660,000/2,681,468  777.0 s  build_ndist 10,642,081,995
+[hnsw] inserted 2,680,000/2,681,468  786.5 s  build_ndist 10,719,387,558
+[hnsw] inserted 2,681,468/2,681,468  787.2 s  build_ndist 10,725,107,666
+[20261203T202613Z-cd8730c6] hnsw n=2681468: cumulative build 1191.7s, index 367.0 MiB
+  K=1   ef=10: recall=0.8969 qps=17626.4 ndist=384
+  K=1   ef=20: recall=0.9476 qps=12623.1 ndist=539
+  K=1   ef=40: recall=0.9733 qps=8086.0 ndist=820
+  K=1   ef=80: recall=0.9867 qps=4900.6 ndist=1352
+  K=1   ef=160: recall=0.9948 qps=2752.1 ndist=2354
+  K=1   ef=320: recall=0.9977 qps=1498.3 ndist=4278
+  K=1   ef=640: recall=0.9986 qps=811.4 ndist=7956
+  K=10  ef=10: recall=0.8626 qps=17672.2 ndist=384
+  K=10  ef=20: recall=0.9343 qps=12870.7 ndist=539
+  K=10  ef=40: recall=0.9646 qps=8056.0 ndist=820
+  K=10  ef=80: recall=0.9836 qps=4888.8 ndist=1352
+  K=10  ef=160: recall=0.9929 qps=2743.0 ndist=2354
+  K=10  ef=320: recall=0.9965 qps=1478.4 ndist=4278
+  K=10  ef=640: recall=0.9979 qps=785.5 ndist=7956
+  K=100 ef=10: recall=0.9434 qps=4077.6 ndist=1605
+  K=100 ef=20: recall=0.9434 qps=4067.2 ndist=1605
+  K=100 ef=40: recall=0.9434 qps=4016.7 ndist=1605
+  K=100 ef=80: recall=0.9434 qps=4179.4 ndist=1605
+  K=100 ef=160: recall=0.9685 qps=2590.2 ndist=2354
+  K=100 ef=320: recall=0.9863 qps=1463.1 ndist=4278
+  K=100 ef=640: recall=0.9937 qps=779.9 ndist=7956

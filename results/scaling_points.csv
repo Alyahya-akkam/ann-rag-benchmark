@@ -1,0 +1,541 @@
+quantity,config,n,K,budget,value,status,note
+build_seconds,exact,10000,,,0.004970470996,ok,
+index_bytes,exact,10000,,,0,ok,
+index_bytes_per_point,exact,10000,,,0,ok,
+build_seconds,exact,30000,,,0.01498620398,ok,
+index_bytes,exact,30000,,,0,ok,
+index_bytes_per_point,exact,30000,,,0,ok,
+build_seconds,exact,100000,,,0.090029693,ok,
+index_bytes,exact,100000,,,0,ok,
+index_bytes_per_point,exact,100000,,,0,ok,
+build_seconds,exact,300000,,,0.259524419,ok,
+index_bytes,exact,300000,,,0,ok,
+index_bytes_per_point,exact,300000,,,0,ok,
+build_seconds,exact,1000000,,,0.590416062,ok,
+index_bytes,exact,1000000,,,0,ok,
+index_bytes_per_point,exact,1000000,,,0,ok,
+build_seconds,exact,2681468,,,1.401151079,ok,
+index_bytes,exact,2681468,,,0,ok,
+index_bytes_per_point,exact,2681468,,,0,ok,
+build_seconds,hnsw,10000,,,1.151199205,ok,
+index_bytes,hnsw,10000,,,1439264,ok,
+index_bytes_per_point,hnsw,10000,,,143.9264,ok,
+build_seconds,hnsw,30000,,,4.245536408,ok,
+index_bytes,hnsw,30000,,,4308548,ok,
+index_bytes_per_point,hnsw,30000,,,143.6182667,ok,
+build_seconds,hnsw,100000,,,20.15026984,ok,
+index_bytes,hnsw,100000,,,14349648,ok,
+index_bytes_per_point,hnsw,100000,,,143.49648,ok,
+build_seconds,hnsw,300000,,,90.34387621,ok,
+index_bytes,hnsw,300000,,,43040040,ok,
+index_bytes_per_point,hnsw,300000,,,143.4668,ok,
+build_seconds,hnsw,1000000,,,404.4903058,ok,
+index_bytes,hnsw,1000000,,,143502856,ok,
+index_bytes_per_point,hnsw,1000000,,,143.502856,ok,
+build_seconds,hnsw,2681468,,,1191.667594,ok,
+index_bytes,hnsw,2681468,,,384848280,ok,
+index_bytes_per_point,hnsw,2681468,,,143.521489,ok,
+build_seconds,kdtree,10000,,,0.09920729601,ok,
+index_bytes,kdtree,10000,,,753128,ok,
+index_bytes_per_point,kdtree,10000,,,75.3128,ok,
+build_seconds,kdtree,30000,,,0.343257767,ok,
+index_bytes,kdtree,30000,,,1866344,ok,
+index_bytes_per_point,kdtree,30000,,,62.21146667,ok,
+build_seconds,kdtree,100000,,,2.288580727,ok,
+index_bytes,kdtree,100000,,,6745640,ok,
+index_bytes_per_point,kdtree,100000,,,67.4564,ok,
+build_seconds,kdtree,300000,,,8.335536191,ok,
+index_bytes,kdtree,300000,,,23382824,ok,
+index_bytes_per_point,kdtree,300000,,,77.94274667,ok,
+build_seconds,kdtree,1000000,,,32.63508605,ok,
+index_bytes,kdtree,1000000,,,61165736,ok,
+index_bytes_per_point,kdtree,1000000,,,61.165736,ok,
+build_seconds,kdtree,2681468,,,117.3381816,ok,
+index_bytes,kdtree,2681468,,,197196056,ok,
+index_bytes_per_point,kdtree,2681468,,,73.54033537,ok,
+build_seconds,lshA,10000,,,0.097198089,ok,
+index_bytes,lshA,10000,,,9214336,ok,
+index_bytes_per_point,lshA,10000,,,921.4336,ok,
+build_seconds,lshA,30000,,,0.269733852,ok,
+index_bytes,lshA,30000,,,24996480,ok,
+index_bytes_per_point,lshA,30000,,,833.216,ok,
+build_seconds,lshA,100000,,,0.805069661,ok,
+index_bytes,lshA,100000,,,80889344,ok,
+index_bytes_per_point,lshA,100000,,,808.89344,ok,
+build_seconds,lshA,300000,,,2.435686001,ok,
+index_bytes,lshA,300000,,,242380800,ok,
+index_bytes_per_point,lshA,300000,,,807.936,ok,
+build_seconds,lshA,1000000,,,8.321388848,ok,
+index_bytes,lshA,1000000,,,793969408,ok,
+index_bytes_per_point,lshA,1000000,,,793.969408,ok,
+build_seconds,lshA,2681468,,,23.14458287,ok,
+index_bytes,lshA,2681468,,,2098788576,ok,
+index_bytes_per_point,lshA,2681468,,,782.7013323,ok,
+build_seconds,lshB,10000,,,0.105461397,ok,
+index_bytes,lshB,10000,,,9611648,ok,
+index_bytes_per_point,lshB,10000,,,961.1648,ok,
+build_seconds,lshB,30000,,,0.320168304,ok,
+index_bytes,lshB,30000,,,25393792,ok,
+index_bytes_per_point,lshB,30000,,,846.4597333,ok,
+build_seconds,lshB,100000,,,1.108139325,ok,
+index_bytes,lshB,100000,,,81286656,ok,
+index_bytes_per_point,lshB,100000,,,812.86656,ok,
+build_seconds,lshB,300000,,,3.116614003,ok,
+index_bytes,lshB,300000,,,242778112,ok,
+index_bytes_per_point,lshB,300000,,,809.2603733,ok,
+build_seconds,lshB,1000000,,,10.63203408,ok,
+index_bytes,lshB,1000000,,,794366720,ok,
+index_bytes_per_point,lshB,1000000,,,794.36672,ok,
+build_seconds,lshB,2681468,,,28.84271242,ok,
+index_bytes,lshB,2681468,,,2099185888,ok,
+index_bytes_per_point,lshB,2681468,,,782.8495018,ok,
+build_seconds,lshC,10000,,,0.120450948,ok,
+index_bytes,lshC,10000,,,10008960,ok,
+index_bytes_per_point,lshC,10000,,,1000.896,ok,
+build_seconds,lshC,30000,,,0.350571556,ok,
+index_bytes,lshC,30000,,,25791104,ok,
+index_bytes_per_point,lshC,30000,,,859.7034667,ok,
+build_seconds,lshC,100000,,,1.134166578,ok,
+index_bytes,lshC,100000,,,81683968,ok,
+index_bytes_per_point,lshC,100000,,,816.83968,ok,
+build_seconds,lshC,300000,,,3.415366111,ok,
+index_bytes,lshC,300000,,,243175424,ok,
+index_bytes_per_point,lshC,300000,,,810.5847467,ok,
+build_seconds,lshC,1000000,,,11.63524522,ok,
+index_bytes,lshC,1000000,,,794764032,ok,
+index_bytes_per_point,lshC,1000000,,,794.764032,ok,
+build_seconds,lshC,2681468,,,32.25791203,ok,
+index_bytes,lshC,2681468,,,2099583200,ok,
+index_bytes_per_point,lshC,2681468,,,782.9976714,ok,
+build_seconds,lshT,10000,,,0.173955345,ok,
+index_bytes,lshT,10000,,,11200896,ok,
+index_bytes_per_point,lshT,10000,,,1120.0896,ok,
+build_seconds,lshT,30000,,,0.507222358,ok,
+index_bytes,lshT,30000,,,26983040,ok,
+index_bytes_per_point,lshT,30000,,,899.4346667,ok,
+build_seconds,lshT,100000,,,1.629935655,ok,
+index_bytes,lshT,100000,,,82875904,ok,
+index_bytes_per_point,lshT,100000,,,828.75904,ok,
+build_seconds,lshT,300000,,,5.054187592,ok,
+index_bytes,lshT,300000,,,244367360,ok,
+index_bytes_per_point,lshT,300000,,,814.5578667,ok,
+build_seconds,lshT,1000000,,,17.26295838,ok,
+index_bytes,lshT,1000000,,,795955968,ok,
+index_bytes_per_point,lshT,1000000,,,795.955968,ok,
+build_seconds,lshT,2681468,,,46.97329742,ok,
+index_bytes,lshT,2681468,,,2100775136,ok,
+index_bytes_per_point,lshT,2681468,,,783.4421802,ok,
+kd_coord_ops_over_tdn_log2_n_over_b,kdtree,10000,,,1.076691395,ok,build_coord_ops / (t d n log2(n/b)); should be near constant
+kd_coord_ops_over_tdn_depth,kdtree,10000,,,1,ok,"build_coord_ops / (t d n h), h = leaf depth"
+kd_depth,kdtree,10000,,,10,ok,
+kd_ceil_log2_n_over_b,kdtree,10000,,,10,ok,
+kd_mean_leaf_size,kdtree,10000,,,9.765625,ok,points per leaf = n / leaves per tree
+kd_build_ns_per_coord_op,kdtree,10000,,,0.3229404167,ok,
+kd_coord_ops_over_tdn_log2_n_over_b,kdtree,30000,,,1.011710561,ok,build_coord_ops / (t d n log2(n/b)); should be near constant
+kd_coord_ops_over_tdn_depth,kdtree,30000,,,1,ok,"build_coord_ops / (t d n h), h = leaf depth"
+kd_depth,kdtree,30000,,,11,ok,
+kd_ceil_log2_n_over_b,kdtree,30000,,,11,ok,
+kd_mean_leaf_size,kdtree,30000,,,14.6484375,ok,points per leaf = n / leaves per tree
+kd_build_ns_per_coord_op,kdtree,30000,,,0.3385986496,ok,
+kd_coord_ops_over_tdn_log2_n_over_b,kdtree,100000,,,1.030957229,ok,build_coord_ops / (t d n log2(n/b)); should be near constant
+kd_coord_ops_over_tdn_depth,kdtree,100000,,,1,ok,"build_coord_ops / (t d n h), h = leaf depth"
+kd_depth,kdtree,100000,,,13,ok,
+kd_ceil_log2_n_over_b,kdtree,100000,,,13,ok,
+kd_mean_leaf_size,kdtree,100000,,,12.20703125,ok,points per leaf = n / leaves per tree
+kd_build_ns_per_coord_op,kdtree,100000,,,0.5730620811,ok,
+kd_coord_ops_over_tdn_log2_n_over_b,kdtree,300000,,,1.056739666,ok,build_coord_ops / (t d n log2(n/b)); should be near constant
+kd_coord_ops_over_tdn_depth,kdtree,300000,,,1,ok,"build_coord_ops / (t d n h), h = leaf depth"
+kd_depth,kdtree,300000,,,15,ok,
+kd_ceil_log2_n_over_b,kdtree,300000,,,15,ok,
+kd_mean_leaf_size,kdtree,300000,,,9.155273438,ok,points per leaf = n / leaves per tree
+kd_build_ns_per_coord_op,kdtree,300000,,,0.6029757083,ok,
+kd_coord_ops_over_tdn_log2_n_over_b,kdtree,1000000,,,1.004295335,ok,build_coord_ops / (t d n log2(n/b)); should be near constant
+kd_coord_ops_over_tdn_depth,kdtree,1000000,,,1,ok,"build_coord_ops / (t d n h), h = leaf depth"
+kd_depth,kdtree,1000000,,,16,ok,
+kd_ceil_log2_n_over_b,kdtree,1000000,,,16,ok,
+kd_mean_leaf_size,kdtree,1000000,,,15.25878906,ok,points per leaf = n / leaves per tree
+kd_build_ns_per_coord_op,kdtree,1000000,,,0.6639625254,ok,
+kd_coord_ops_over_tdn_log2_n_over_b,kdtree,2681468,,,1.037189489,ok,build_coord_ops / (t d n log2(n/b)); should be near constant
+kd_coord_ops_over_tdn_depth,kdtree,2681468,,,1,ok,"build_coord_ops / (t d n h), h = leaf depth"
+kd_depth,kdtree,2681468,,,18,ok,
+kd_ceil_log2_n_over_b,kdtree,2681468,,,18,ok,
+kd_mean_leaf_size,kdtree,2681468,,,10.22898865,ok,points per leaf = n / leaves per tree
+kd_build_ns_per_coord_op,kdtree,2681468,,,0.791358039,ok,
+hnsw_build_ndist_per_point,hnsw,10000,,,2495.7936,ok,
+hnsw_build_ns_per_distance,hnsw,10000,,,46.12557725,ok,build_seconds / build_ndist (includes graph bookkeeping)
+hnsw_build_ndist_per_point,hnsw,30000,,,3109.938433,ok,
+hnsw_build_ns_per_distance,hnsw,30000,,,45.5050424,ok,build_seconds / build_ndist (includes graph bookkeeping)
+hnsw_build_ndist_per_point,hnsw,100000,,,3602.1632,ok,
+hnsw_build_ns_per_distance,hnsw,100000,,,55.93935843,ok,build_seconds / build_ndist (includes graph bookkeeping)
+hnsw_build_ndist_per_point,hnsw,300000,,,3902.105797,ok,
+hnsw_build_ns_per_distance,hnsw,300000,,,77.17531756,ok,build_seconds / build_ndist (includes graph bookkeeping)
+hnsw_build_ndist_per_point,hnsw,1000000,,,4049.285772,ok,
+hnsw_build_ns_per_distance,hnsw,1000000,,,99.89176576,ok,build_seconds / build_ndist (includes graph bookkeeping)
+hnsw_build_ndist_per_point,hnsw,2681468,,,3999.714957,ok,
+hnsw_build_ns_per_distance,hnsw,2681468,,,111.1100821,ok,build_seconds / build_ndist (includes graph bookkeeping)
+ns_per_distance,exact,10000,10,,26.81443743,ok,
+ns_per_distance,exact,30000,10,,25.62592889,ok,
+ns_per_distance,exact,100000,10,,61.75122468,ok,
+ns_per_distance,exact,300000,10,,77.97719818,ok,
+ns_per_distance,exact,1000000,10,,83.67554972,ok,
+ns_per_distance,exact,2681468,10,,87.11433029,ok,
+ns_per_distance,hnsw,10000,10,10,49.5224278,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,10000,10,20,49.48473415,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,10000,10,40,50.05120322,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,10000,10,80,51.56604008,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,10000,10,160,54.1833384,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,10000,10,320,59.63259662,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,10000,10,640,66.47494437,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,10,53.19426694,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,20,51.75736925,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,40,53.85306557,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,80,52.89020001,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,160,54.45000466,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,320,58.33646958,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,30000,10,640,63.01730685,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,10,81.96585304,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,20,82.82743014,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,40,84.01211262,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,80,86.25815357,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,160,87.16674531,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,320,92.67124175,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,100000,10,640,95.31991687,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,10,108.6501832,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,20,110.0736306,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,40,118.4357151,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,80,114.2058725,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,160,115.5952656,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,320,119.6711123,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,300000,10,640,121.869508,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,10,132.2654283,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,20,133.5266277,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,40,138.2949493,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,80,139.8341592,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,160,138.1352944,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,320,137.2944675,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,1000000,10,640,145.6765638,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,10,147.2688079,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,20,144.0769515,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,40,151.4405577,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,80,151.3362757,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,160,154.8630182,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,320,158.1244838,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,hnsw,2681468,10,640,160.0177918,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,10000,10,64,82.78452852,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,10000,10,256,80.08876405,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,10000,10,1024,103.0632534,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,10000,10,4096,168.2382452,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,10000,10,16384,270.2661773,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,10000,10,65536,269.5705557,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,30000,10,64,75.61629851,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,30000,10,256,72.65383093,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,30000,10,1024,77.64310473,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,30000,10,4096,106.2290823,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,30000,10,16384,225.7184271,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,30000,10,65536,224.3349256,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,100000,10,64,139.1782918,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,100000,10,256,125.5981541,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,100000,10,1024,134.5604396,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,100000,10,4096,154.3748279,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,100000,10,16384,206.9329301,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,100000,10,65536,372.2675892,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,300000,10,64,193.3164557,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,300000,10,256,182.6715372,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,300000,10,1024,180.8426944,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,300000,10,4096,191.2878818,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,300000,10,16384,220.1953037,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,300000,10,65536,302.2961701,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,1000000,10,64,193.1782462,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,1000000,10,256,174.3974552,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,1000000,10,1024,177.6592155,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,1000000,10,4096,185.65601,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,1000000,10,16384,201.9586813,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,1000000,10,65536,236.2543906,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,2681468,10,64,250.8739141,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,2681468,10,256,231.2998336,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,2681468,10,1024,226.5066396,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,2681468,10,4096,226.9563941,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,2681468,10,16384,238.8011859,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,kdtree,2681468,10,65536,268.2781052,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,1,192.5582596,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,2,119.3587911,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,4,92.65041211,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,8,81.02505634,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,16,79.69265738,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,32,79.34514501,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,10000,10,64,77.59360832,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,1,110.2363288,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,2,86.04339526,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,4,76.7046,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,8,75.58512396,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,16,70.35370668,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,32,69.02708413,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,30000,10,64,70.05732354,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,1,83.72591243,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,2,88.2503496,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,4,89.85390319,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,8,95.14459793,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,16,98.12693794,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,32,101.6131066,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,100000,10,64,104.0938606,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,1,100.7691131,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,2,115.8999332,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,4,114.8979212,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,8,120.1282732,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,16,121.5359281,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,32,123.5877471,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,300000,10,64,124.6201635,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,1,125.2706977,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,2,142.0862634,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,4,131.1855471,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,8,129.6160619,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,16,131.2752402,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,32,132.5884932,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,1000000,10,64,135.5145876,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,1,139.9927343,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,2,156.9141699,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,4,140.7372967,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,8,138.5486883,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,16,140.8952264,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,32,141.9710708,ok,mean_ms / mean_ndist (includes non-distance work)
+ns_per_distance,lshA,2681468,10,64,144.4670774,ok,mean_ms / mean_ndist (includes non-distance work)
+budget_at_recall0.90,hnsw,10000,10,,19.96316443,interpolated,
+ndist_at_recall0.90,hnsw,10000,10,,460.8033676,interpolated,
+ms_at_recall0.90,hnsw,10000,10,,0.02280277832,interpolated,
+budget_at_recall0.95,hnsw,10000,10,,35.70014398,interpolated,
+ndist_at_recall0.95,hnsw,10000,10,,694.4654708,interpolated,
+ms_at_recall0.95,hnsw,10000,10,,0.03469398089,interpolated,
+budget_at_recall0.90,hnsw,30000,10,,22.36190266,interpolated,
+ndist_at_recall0.90,hnsw,30000,10,,539.0473099,interpolated,
+ms_at_recall0.90,hnsw,30000,10,,0.0280785821,interpolated,
+budget_at_recall0.95,hnsw,30000,10,,42.13508587,interpolated,
+ndist_at_recall0.95,hnsw,30000,10,,843.5580743,interpolated,
+ms_at_recall0.95,hnsw,30000,10,,0.04536674316,interpolated,
+budget_at_recall0.90,hnsw,100000,10,,21.94036895,interpolated,
+ndist_at_recall0.90,hnsw,100000,10,,561.4994901,interpolated,
+ms_at_recall0.90,hnsw,100000,10,,0.04659587644,interpolated,
+budget_at_recall0.95,hnsw,100000,10,,43.84362695,interpolated,
+ndist_at_recall0.95,hnsw,100000,10,,914.123659,interpolated,
+ms_at_recall0.95,hnsw,100000,10,,0.0770661301,interpolated,
+budget_at_recall0.90,hnsw,300000,10,,17.64555759,interpolated,
+ndist_at_recall0.90,hnsw,300000,10,,506.0380349,interpolated,
+ms_at_recall0.90,hnsw,300000,10,,0.05557059081,interpolated,
+budget_at_recall0.95,hnsw,300000,10,,35.75408116,interpolated,
+ndist_at_recall0.95,hnsw,300000,10,,801.0391484,interpolated,
+ms_at_recall0.95,hnsw,300000,10,,0.09375368746,interpolated,
+budget_at_recall0.90,hnsw,1000000,10,,15.27939169,interpolated,
+ndist_at_recall0.90,hnsw,1000000,10,,474.9288366,interpolated,
+ms_at_recall0.90,hnsw,1000000,10,,0.063182319,interpolated,
+budget_at_recall0.95,hnsw,1000000,10,,30.50338429,interpolated,
+ndist_at_recall0.95,hnsw,1000000,10,,716.5054996,interpolated,
+ms_at_recall0.95,hnsw,1000000,10,,0.09773883329,interpolated,
+budget_at_recall0.90,hnsw,2681468,10,,14.35545152,interpolated,
+ndist_at_recall0.90,hnsw,2681468,10,,458.5431198,interpolated,
+ms_at_recall0.90,hnsw,2681468,10,,0.06676168412,interpolated,
+budget_at_recall0.95,hnsw,2681468,10,,28.6236651,interpolated,
+ndist_at_recall0.95,hnsw,2681468,10,,669.6505389,interpolated,
+ms_at_recall0.95,hnsw,2681468,10,,0.09900089041,interpolated,
+budget_at_recall0.90,kdtree,10000,10,,967.524319,interpolated,
+ndist_at_recall0.90,kdtree,10000,10,,4946.513225,interpolated,
+ms_at_recall0.90,kdtree,10000,10,,0.5045690874,interpolated,
+budget_at_recall0.95,kdtree,10000,10,,1901.025256,interpolated,
+ndist_at_recall0.95,kdtree,10000,10,,6788.864413,interpolated,
+ms_at_recall0.95,kdtree,10000,10,,0.8707207556,interpolated,
+budget_at_recall0.90,kdtree,30000,10,,1616.163504,interpolated,
+ndist_at_recall0.90,kdtree,30000,10,,12694.07436,interpolated,
+ms_at_recall0.90,kdtree,30000,10,,1.092744173,interpolated,
+budget_at_recall0.95,kdtree,30000,10,,2752.761108,interpolated,
+ndist_at_recall0.95,kdtree,30000,10,,17705.62429,interpolated,
+ms_at_recall0.95,kdtree,30000,10,,1.719204417,interpolated,
+budget_at_recall0.90,kdtree,100000,10,,3780.818186,interpolated,
+ndist_at_recall0.90,kdtree,100000,10,,28981.97983,interpolated,
+ms_at_recall0.90,kdtree,100000,10,,4.438729807,interpolated,
+budget_at_recall0.95,kdtree,100000,10,,7856.513585,interpolated,
+ndist_at_recall0.95,kdtree,100000,10,,46534.02499,interpolated,
+ms_at_recall0.95,kdtree,100000,10,,8.243949059,interpolated,
+budget_at_recall0.90,kdtree,300000,10,,9324.426234,interpolated,
+ndist_at_recall0.90,kdtree,300000,10,,58213.45287,interpolated,
+ms_at_recall0.90,kdtree,300000,10,,12.10541702,interpolated,
+budget_at_recall0.95,kdtree,300000,10,,15468.78366,interpolated,
+ndist_at_recall0.95,kdtree,300000,10,,88213.32658,interpolated,
+ms_at_recall0.95,kdtree,300000,10,,19.31114176,interpolated,
+budget_at_recall0.90,kdtree,1000000,10,,10215.01391,interpolated,
+ndist_at_recall0.90,kdtree,1000000,10,,115447.2783,interpolated,
+ms_at_recall0.90,kdtree,1000000,10,,22.656293,interpolated,
+budget_at_recall0.95,kdtree,1000000,10,,19227.85491,interpolated,
+ndist_at_recall0.95,kdtree,1000000,10,,196316.6998,interpolated,
+ms_at_recall0.95,kdtree,1000000,10,,40.37237215,interpolated,
+budget_at_recall0.90,kdtree,2681468,10,,15908.45946,interpolated,
+ndist_at_recall0.90,kdtree,2681468,10,,135648.5074,interpolated,
+ms_at_recall0.90,kdtree,2681468,10,,32.3580299,interpolated,
+budget_at_recall0.95,kdtree,2681468,10,,39776.28321,interpolated,
+ndist_at_recall0.95,kdtree,2681468,10,,302102.066,interpolated,
+ms_at_recall0.95,kdtree,2681468,10,,77.71982115,interpolated,
+budget_at_recall0.90,lshA,10000,10,,,not_reached,
+ndist_at_recall0.90,lshA,10000,10,,,not_reached,
+ms_at_recall0.90,lshA,10000,10,,,not_reached,
+budget_at_recall0.95,lshA,10000,10,,,not_reached,
+ndist_at_recall0.95,lshA,10000,10,,,not_reached,
+ms_at_recall0.95,lshA,10000,10,,,not_reached,
+budget_at_recall0.90,lshA,30000,10,,,not_reached,
+ndist_at_recall0.90,lshA,30000,10,,,not_reached,
+ms_at_recall0.90,lshA,30000,10,,,not_reached,
+budget_at_recall0.95,lshA,30000,10,,,not_reached,
+ndist_at_recall0.95,lshA,30000,10,,,not_reached,
+ms_at_recall0.95,lshA,30000,10,,,not_reached,
+budget_at_recall0.90,lshA,100000,10,,,not_reached,
+ndist_at_recall0.90,lshA,100000,10,,,not_reached,
+ms_at_recall0.90,lshA,100000,10,,,not_reached,
+budget_at_recall0.95,lshA,100000,10,,,not_reached,
+ndist_at_recall0.95,lshA,100000,10,,,not_reached,
+ms_at_recall0.95,lshA,100000,10,,,not_reached,
+budget_at_recall0.90,lshA,300000,10,,,not_reached,
+ndist_at_recall0.90,lshA,300000,10,,,not_reached,
+ms_at_recall0.90,lshA,300000,10,,,not_reached,
+budget_at_recall0.95,lshA,300000,10,,,not_reached,
+ndist_at_recall0.95,lshA,300000,10,,,not_reached,
+ms_at_recall0.95,lshA,300000,10,,,not_reached,
+budget_at_recall0.90,lshA,1000000,10,,56.90247819,interpolated,
+ndist_at_recall0.90,lshA,1000000,10,,203703.6755,interpolated,
+ms_at_recall0.90,lshA,1000000,10,,27.50282178,interpolated,
+budget_at_recall0.95,lshA,1000000,10,,,not_reached,
+ndist_at_recall0.95,lshA,1000000,10,,,not_reached,
+ms_at_recall0.95,lshA,1000000,10,,,not_reached,
+budget_at_recall0.90,lshA,2681468,10,,44.65467132,interpolated,
+ndist_at_recall0.90,lshA,2681468,10,,455300.4681,interpolated,
+ms_at_recall0.90,lshA,2681468,10,,65.18335108,interpolated,
+budget_at_recall0.95,lshA,2681468,10,,60.9681719,interpolated,
+ndist_at_recall0.95,lshA,2681468,10,,575383.2656,interpolated,
+ms_at_recall0.95,lshA,2681468,10,,83.02256819,interpolated,
+budget_at_recall0.90,lshB,10000,10,,,not_reached,
+ndist_at_recall0.90,lshB,10000,10,,,not_reached,
+ms_at_recall0.90,lshB,10000,10,,,not_reached,
+budget_at_recall0.95,lshB,10000,10,,,not_reached,
+ndist_at_recall0.95,lshB,10000,10,,,not_reached,
+ms_at_recall0.95,lshB,10000,10,,,not_reached,
+budget_at_recall0.90,lshB,30000,10,,,not_reached,
+ndist_at_recall0.90,lshB,30000,10,,,not_reached,
+ms_at_recall0.90,lshB,30000,10,,,not_reached,
+budget_at_recall0.95,lshB,30000,10,,,not_reached,
+ndist_at_recall0.95,lshB,30000,10,,,not_reached,
+ms_at_recall0.95,lshB,30000,10,,,not_reached,
+budget_at_recall0.90,lshB,100000,10,,,not_reached,
+ndist_at_recall0.90,lshB,100000,10,,,not_reached,
+ms_at_recall0.90,lshB,100000,10,,,not_reached,
+budget_at_recall0.95,lshB,100000,10,,,not_reached,
+ndist_at_recall0.95,lshB,100000,10,,,not_reached,
+ms_at_recall0.95,lshB,100000,10,,,not_reached,
+budget_at_recall0.90,lshB,300000,10,,,not_reached,
+ndist_at_recall0.90,lshB,300000,10,,,not_reached,
+ms_at_recall0.90,lshB,300000,10,,,not_reached,
+budget_at_recall0.95,lshB,300000,10,,,not_reached,
+ndist_at_recall0.95,lshB,300000,10,,,not_reached,
+ms_at_recall0.95,lshB,300000,10,,,not_reached,
+budget_at_recall0.90,lshB,1000000,10,,,not_reached,
+ndist_at_recall0.90,lshB,1000000,10,,,not_reached,
+ms_at_recall0.90,lshB,1000000,10,,,not_reached,
+budget_at_recall0.95,lshB,1000000,10,,,not_reached,
+ndist_at_recall0.95,lshB,1000000,10,,,not_reached,
+ms_at_recall0.95,lshB,1000000,10,,,not_reached,
+budget_at_recall0.90,lshB,2681468,10,,,not_reached,
+ndist_at_recall0.90,lshB,2681468,10,,,not_reached,
+ms_at_recall0.90,lshB,2681468,10,,,not_reached,
+budget_at_recall0.95,lshB,2681468,10,,,not_reached,
+ndist_at_recall0.95,lshB,2681468,10,,,not_reached,
+ms_at_recall0.95,lshB,2681468,10,,,not_reached,
+budget_at_recall0.90,lshC,10000,10,,,not_reached,
+ndist_at_recall0.90,lshC,10000,10,,,not_reached,
+ms_at_recall0.90,lshC,10000,10,,,not_reached,
+budget_at_recall0.95,lshC,10000,10,,,not_reached,
+ndist_at_recall0.95,lshC,10000,10,,,not_reached,
+ms_at_recall0.95,lshC,10000,10,,,not_reached,
+budget_at_recall0.90,lshC,30000,10,,,not_reached,
+ndist_at_recall0.90,lshC,30000,10,,,not_reached,
+ms_at_recall0.90,lshC,30000,10,,,not_reached,
+budget_at_recall0.95,lshC,30000,10,,,not_reached,
+ndist_at_recall0.95,lshC,30000,10,,,not_reached,
+ms_at_recall0.95,lshC,30000,10,,,not_reached,
+budget_at_recall0.90,lshC,100000,10,,,not_reached,
+ndist_at_recall0.90,lshC,100000,10,,,not_reached,
+ms_at_recall0.90,lshC,100000,10,,,not_reached,
+budget_at_recall0.95,lshC,100000,10,,,not_reached,
+ndist_at_recall0.95,lshC,100000,10,,,not_reached,
+ms_at_recall0.95,lshC,100000,10,,,not_reached,
+budget_at_recall0.90,lshC,300000,10,,,not_reached,
+ndist_at_recall0.90,lshC,300000,10,,,not_reached,
+ms_at_recall0.90,lshC,300000,10,,,not_reached,
+budget_at_recall0.95,lshC,300000,10,,,not_reached,
+ndist_at_recall0.95,lshC,300000,10,,,not_reached,
+ms_at_recall0.95,lshC,300000,10,,,not_reached,
+budget_at_recall0.90,lshC,1000000,10,,,not_reached,
+ndist_at_recall0.90,lshC,1000000,10,,,not_reached,
+ms_at_recall0.90,lshC,1000000,10,,,not_reached,
+budget_at_recall0.95,lshC,1000000,10,,,not_reached,
+ndist_at_recall0.95,lshC,1000000,10,,,not_reached,
+ms_at_recall0.95,lshC,1000000,10,,,not_reached,
+budget_at_recall0.90,lshC,2681468,10,,,not_reached,
+ndist_at_recall0.90,lshC,2681468,10,,,not_reached,
+ms_at_recall0.90,lshC,2681468,10,,,not_reached,
+budget_at_recall0.95,lshC,2681468,10,,,not_reached,
+ndist_at_recall0.95,lshC,2681468,10,,,not_reached,
+ms_at_recall0.95,lshC,2681468,10,,,not_reached,
+budget_at_recall0.90,lshT,10000,10,,,not_reached,
+ndist_at_recall0.90,lshT,10000,10,,,not_reached,
+ms_at_recall0.90,lshT,10000,10,,,not_reached,
+budget_at_recall0.95,lshT,10000,10,,,not_reached,
+ndist_at_recall0.95,lshT,10000,10,,,not_reached,
+ms_at_recall0.95,lshT,10000,10,,,not_reached,
+budget_at_recall0.90,lshT,30000,10,,,not_reached,
+ndist_at_recall0.90,lshT,30000,10,,,not_reached,
+ms_at_recall0.90,lshT,30000,10,,,not_reached,
+budget_at_recall0.95,lshT,30000,10,,,not_reached,
+ndist_at_recall0.95,lshT,30000,10,,,not_reached,
+ms_at_recall0.95,lshT,30000,10,,,not_reached,
+budget_at_recall0.90,lshT,100000,10,,,not_reached,
+ndist_at_recall0.90,lshT,100000,10,,,not_reached,
+ms_at_recall0.90,lshT,100000,10,,,not_reached,
+budget_at_recall0.95,lshT,100000,10,,,not_reached,
+ndist_at_recall0.95,lshT,100000,10,,,not_reached,
+ms_at_recall0.95,lshT,100000,10,,,not_reached,
+budget_at_recall0.90,lshT,300000,10,,,not_reached,
+ndist_at_recall0.90,lshT,300000,10,,,not_reached,
+ms_at_recall0.90,lshT,300000,10,,,not_reached,
+budget_at_recall0.95,lshT,300000,10,,,not_reached,
+ndist_at_recall0.95,lshT,300000,10,,,not_reached,
+ms_at_recall0.95,lshT,300000,10,,,not_reached,
+budget_at_recall0.90,lshT,1000000,10,,,not_reached,
+ndist_at_recall0.90,lshT,1000000,10,,,not_reached,
+ms_at_recall0.90,lshT,1000000,10,,,not_reached,
+budget_at_recall0.95,lshT,1000000,10,,,not_reached,
+ndist_at_recall0.95,lshT,1000000,10,,,not_reached,
+ms_at_recall0.95,lshT,1000000,10,,,not_reached,
+budget_at_recall0.90,lshT,2681468,10,,,not_reached,
+ndist_at_recall0.90,lshT,2681468,10,,,not_reached,
+ms_at_recall0.90,lshT,2681468,10,,,not_reached,
+budget_at_recall0.95,lshT,2681468,10,,,not_reached,
+ndist_at_recall0.95,lshT,2681468,10,,,not_reached,
+ms_at_recall0.95,lshT,2681468,10,,,not_reached,
+ndist_at_recall0.90,exact,10000,10,,10000,ok,
+ms_at_recall0.90,exact,10000,10,,0.2681443743,ok,
+ndist_at_recall0.90,exact,30000,10,,30000,ok,
+ms_at_recall0.90,exact,30000,10,,0.7687778667,ok,
+ndist_at_recall0.90,exact,100000,10,,100000,ok,
+ms_at_recall0.90,exact,100000,10,,6.175122468,ok,
+ndist_at_recall0.90,exact,300000,10,,300000,ok,
+ms_at_recall0.90,exact,300000,10,,23.39315945,ok,
+ndist_at_recall0.90,exact,1000000,10,,1000000,ok,
+ms_at_recall0.90,exact,1000000,10,,83.67554972,ok,
+ndist_at_recall0.90,exact,2681468,10,,2681468,ok,
+ms_at_recall0.90,exact,2681468,10,,233.594289,ok,
+ndist_at_recall0.95,exact,10000,10,,10000,ok,
+ms_at_recall0.95,exact,10000,10,,0.2681443743,ok,
+ndist_at_recall0.95,exact,30000,10,,30000,ok,
+ms_at_recall0.95,exact,30000,10,,0.7687778667,ok,
+ndist_at_recall0.95,exact,100000,10,,100000,ok,
+ms_at_recall0.95,exact,100000,10,,6.175122468,ok,
+ndist_at_recall0.95,exact,300000,10,,300000,ok,
+ms_at_recall0.95,exact,300000,10,,23.39315945,ok,
+ndist_at_recall0.95,exact,1000000,10,,1000000,ok,
+ms_at_recall0.95,exact,1000000,10,,83.67554972,ok,
+ndist_at_recall0.95,exact,2681468,10,,2681468,ok,
+ms_at_recall0.95,exact,2681468,10,,233.594289,ok,

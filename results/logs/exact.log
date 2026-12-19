@@ -1,0 +1,14 @@
+[20261203T224142Z-02c7041d] exact n=10000 d=384 params={} data=real threads=1: build 0.005s, index 0.0 MiB, peak RSS 0.20 GiB
+  K=10  none=none: recall=1.0000 qps=3729.3 mean=0.268ms p95=0.350ms ndist=10000 nq=3452
+[20261203T224143Z-54c71053] exact n=30000 d=384 params={} data=real threads=1: build 0.015s, index 0.0 MiB, peak RSS 0.28 GiB
+  K=10  none=none: recall=1.0000 qps=1300.8 mean=0.769ms p95=0.885ms ndist=30000 nq=3452
+[20261203T224146Z-1476c41c] exact n=100000 d=384 params={} data=real threads=1: build 0.090s, index 0.0 MiB, peak RSS 0.59 GiB
+  K=10  none=none: recall=1.0000 qps=161.9 mean=6.175ms p95=7.025ms ndist=100000 nq=3452
+[20261203T224208Z-1bc6e2a7] exact n=300000 d=384 params={} data=real threads=1: build 0.260s, index 0.0 MiB, peak RSS 0.91 GiB
+  K=10  none=none: recall=1.0000 qps=42.7 mean=23.393ms p95=24.579ms ndist=300000 nq=3452
+[20261203T224330Z-74c097d5] exact n=1000000 d=384 params={} data=real threads=1: build 0.590s, index 0.0 MiB, peak RSS 1.94 GiB
+  K=10  none=none: recall=1.0000 qps=12.0 mean=83.676ms p95=86.810ms ndist=1000000 nq=3452
+[20261203T224822Z-50944f05] exact n=2681468 d=384 params={} data=real threads=1: build 1.401s, index 0.0 MiB, peak RSS 4.35 GiB
+  K=1   none=none: recall=1.0000 qps=4.3 mean=233.392ms p95=244.985ms ndist=2681468 nq=3452
+  K=10  none=none: recall=1.0000 qps=4.3 mean=233.594ms p95=245.594ms ndist=2681468 nq=3452
+  K=100 none=none: recall=1.0000 qps=4.3 mean=234.154ms p95=246.753ms ndist=2681468 nq=3452

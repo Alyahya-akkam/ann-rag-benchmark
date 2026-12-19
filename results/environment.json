@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-12-04T01:05:48Z",
+  "cpu_model": "AMD Ryzen 7 7800X3D 8-Core Processor",
+  "cpu_cores": 8,
+  "cpu_threads": 16,
+  "l3_cache_bytes": 100663296,
+  "l3_cache_source": "/sys/devices/system/cpu/cpu0/cache/index3/size",
+  "mem_total_gib": 15.451,
+  "os": "Ubuntu 26.04 LTS",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "numba": "0.68.1",
+    "faiss-cpu": "1.16.0",
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0"
+  },
+  "data_provenance": {
+    "dataset": "BeIR/nq",
+    "dataset_revision": "b7253e6c379163d024ddb1d6948152a91a2e3b46",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "N_full_corpus": 2681468,
+    "n_rows": 2681468,
+    "n_queries": 3452,
+    "d": 384
+  },
+  "data_provenance_source": "data/META.json"
+}
