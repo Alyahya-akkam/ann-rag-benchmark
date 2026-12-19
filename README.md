@@ -1,6 +1,6 @@
 # ANN search for RAG: experiments
 
-Code and results for my ICS 553 term project. I implemented three approximate
+Code and results for our ICS 553 term project. I implemented three approximate
 nearest-neighbor methods from scratch (a randomized KD-forest, p-stable LSH and
 HNSW) plus an exact scan. Then I checked how well their textbook analyses predict
 what actually happens on a retrieval workload: 2,681,468 Wikipedia passages from
